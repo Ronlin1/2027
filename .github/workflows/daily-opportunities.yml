@@ -1,0 +1,109 @@
+name: Daily Opportunity Tracker
+
+on:
+  schedule:
+    # GitHub schedules use UTC. These attempts run at 08:37, 11:37, 13:37, 15:37, and 18:37 Africa/Kampala.
+    # The job skips itself after five Ronlin1-authored tracker commits for the UTC day.
+    - cron: "37 5 * * *"
+    - cron: "37 8 * * *"
+    - cron: "37 10 * * *"
+    - cron: "37 12 * * *"
+    - cron: "37 15 * * *"
+  workflow_dispatch:
+    inputs:
+      max_items:
+        description: "Maximum new opportunities to add per run"
+        required: false
+        type: number
+        default: 2
+      max_daily_commits:
+        description: "Maximum opportunity commits per UTC day"
+        required: false
+        type: number
+        default: 5
+      dry_run:
+        description: "Preview the update without committing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-opportunity-tracker
+  cancel-in-progress: false
+
+jobs:
+  update-opportunities:
+    if: github.repository == 'Ronlin1/2027'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check daily update
+        id: daily
+        env:
+          DAILY_LIMIT: ${{ github.event_name == 'workflow_dispatch' && inputs.max_daily_commits || 5 }}
+        run: |
+          today="$(date -u +'%Y-%m-%d')"
+          if [[ ! "$DAILY_LIMIT" =~ ^[1-9][0-9]?$ ]]; then
+            echo "::error::Daily limit must be an integer between 1 and 99."
+            exit 1
+          fi
+          max_daily_commits="$DAILY_LIMIT"
+          daily_count="$(git log --since="$today 00:00:00 +0000" --author="Ronlin1" --fixed-strings --grep="Update opportunities ($today" --format="%H" | wc -l | tr -d '[:space:]')"
+
+          echo "today=$today" >> "$GITHUB_OUTPUT"
+          echo "daily_count=$daily_count" >> "$GITHUB_OUTPUT"
+          echo "max_daily_commits=$max_daily_commits" >> "$GITHUB_OUTPUT"
+
+          if [ "$daily_count" -ge "$max_daily_commits" ]; then
+            echo "daily_limit_reached=true" >> "$GITHUB_OUTPUT"
+            echo "Opportunity tracker already made $daily_count commits for $today."
+          else
+            echo "daily_limit_reached=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Update README
+        if: steps.daily.outputs.daily_limit_reached != 'true' || inputs.dry_run
+        env:
+          MAX_ITEMS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_items || 2 }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+        run: |
+          if [[ ! "$MAX_ITEMS" =~ ^[1-9][0-9]?$ ]]; then
+            echo "::error::Item limit must be an integer between 1 and 99."
+            exit 1
+          fi
+          args=(--max-items "$MAX_ITEMS")
+          if [[ "$DRY_RUN" == "true" ]]; then
+            args+=(--dry-run)
+          fi
+          python scripts/update_opportunities.py "${args[@]}"
+
+      - name: Commit README changes
+        if: steps.daily.outputs.daily_limit_reached != 'true' && !inputs.dry_run
+        run: |
+          if git diff --quiet README.md; then
+            echo "No README changes to commit."
+            exit 0
+          fi
+
+          git config user.name "Ronlin1"
+          git config user.email "66623378+Ronlin1@users.noreply.github.com"
+          git add README.md
+          next_count=$(( ${{ steps.daily.outputs.daily_count }} + 1 ))
+          git commit -m "Update opportunities (${{ steps.daily.outputs.today }} #$next_count)"
+          git push
