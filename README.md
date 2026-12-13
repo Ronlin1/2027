@@ -1,10 +1,45 @@
 # 2027 Opportunity Tracker
 
-Scholarships, fellowships, grants, hackathons, and other opportunities with 2027 deadlines.
+## Opportunities from my LinkedIn post
 
-Dates below are planning dates, normally a few days before the real cutoff. Check the linked source for the exact deadline and eligibility before applying.
+These dates come from the post. Check the linked programme for eligibility, application windows and any deadline changes.
 
-The Daily Opportunity Tracker checks the same public RSS sources as the [2026 tracker](https://github.com/Ronlin1/2026) at 08:37, 11:37, 13:37, 15:37, and 18:37 East Africa Time.
+| Deadline or window | Opportunity |
+| --- | --- |
+| 13 Dec 2026, 11:59 pm EST | [IEEE GenAI for Good Challenge](https://ieeeht.org/get-involved/funding-opportunities/genai-for-good/) |
+| 17 Dec 2026 | [Mozilla Fellowship](https://lnkd.in/dnK8c2s3) |
+| 17 Dec 2026 | [Tor Project Community Fellowship](https://nc.torproject.net/apps/forms/s/Dtk65kWacFaq8ejwsXYSsZmr) |
+| 18 Dec 2026 | [Global Citizen–Cisco Youth Award](https://lnkd.in/dqDsvjYc) |
+| 31 Dec 2026 | [RC Trust Internship 2027](https://lnkd.in/eTKkpssN) |
+| 3 Jan 2027 | [NLnet Open-Source Grants](https://nlnet.nl/propose/) |
+| 3 Jan 2027 | [Elevate Africa Fellowship](https://lnkd.in/deWrQJeA) |
+| 3 Jan 2027 | [The SAMA Innovation Café](https://lnkd.in/dmdRrQeY) |
+| 4 Jan 2027 | [MLH Fellowship](https://lnkd.in/dBGfvHge) |
+| Rolling through 10 Jan 2027 | [Green Founders Fellowship](https://actionshouse.org/fellowship) |
+| 13 Jan 2027 | [Queen Elizabeth Commonwealth Scholarships](https://lnkd.in/dv5Fnm6A) |
+| 16 Dec 2026 – 13 Jan 2027 | [SPAR AI Safety Fellowship](https://sparai.org/) |
+| 21 Jan 2027 | [CERN openlab Summer Programme](https://lnkd.in/d34Qc6nm) |
+| 31 Jan 2027 | [beVisioneers Fellowship](https://lnkd.in/drFzw_se) |
+| 31 Jan 2027 | [Commonwealth Youth Awards 2027](https://lnkd.in/dyW5VY8g) |
+| 1 Feb 2027 | [The Qynari Story Competition](https://lnkd.in/dQZ_Vg7J) |
+| 2 Feb 2027 | [Critical Emerging Technologies Exchange](https://lnkd.in/dtpvpa5Z) |
+| 15 Feb 2027 | [MIT App Inventor](https://lnkd.in/dqVGvCQR) |
+| 28 Feb 2027 | [Anthropic AI Fellowship](https://lnkd.in/dwZTdhnn) |
+| 15–30 Mar 2027 | [Google Summer of Code 2027](https://lnkd.in/dnAEKt8D) |
+| Rolling | [Anthropic Fellows Program](https://lnkd.in/dFwF4HUR) |
+| Rolling | [AAIF Ambassador Program](https://lnkd.in/d7sa6Jpb) |
+| Rolling | [Microsoft Datacenter Academy](https://careers.microsoft.com/v2/global/en/datacenteracademy.html) |
+
+## More opportunities
+
+- [CERN Summer Student Programme](https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/) — 21 January 2027, 23:59 Geneva time. A separate programme from CERN openlab.
+- [Summer@EPFL](https://summer.epfl.ch/) — 28 November 2027. Check back closer to the deadline for the application window.
+
+## Automated listings
+
+The tracker checks the same ten public RSS feeds as the [2026 tracker](https://github.com/Ronlin1/2026) independently at 08:37, 11:37, 13:37, 15:37, 18:37 and 21:37 East Africa Time. Each run can add up to two new opportunities with 2027 deadlines.
+
+The checklist uses early planning dates. For example, Elevate Africa appears below on 1 January so you can prepare for the 3 January deadline in the post. Confirm exact dates with each organiser.
 
 <details open>
  <summary><h2> JAN :sparkles: </h2></summary>
