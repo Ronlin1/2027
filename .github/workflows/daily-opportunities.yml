@@ -2,13 +2,14 @@ name: Daily Opportunity Tracker
 
 on:
   schedule:
-    # GitHub schedules use UTC. These attempts run at 08:37, 11:37, 13:37, 15:37, and 18:37 Africa/Kampala.
-    # The job skips itself after five Ronlin1-authored tracker commits for the UTC day.
+    # GitHub schedules use UTC. These attempts run at 08:37, 11:37, 13:37, 15:37, 18:37, and 21:37 Africa/Kampala.
+    # The job skips itself after six Ronlin1-authored tracker commits for the UTC day.
     - cron: "37 5 * * *"
     - cron: "37 8 * * *"
     - cron: "37 10 * * *"
     - cron: "37 12 * * *"
     - cron: "37 15 * * *"
+    - cron: "37 18 * * *"
   workflow_dispatch:
     inputs:
       max_items:
@@ -20,7 +21,7 @@ on:
         description: "Maximum opportunity commits per UTC day"
         required: false
         type: number
-        default: 5
+        default: 6
       dry_run:
         description: "Preview the update without committing"
         type: boolean
@@ -53,7 +54,7 @@ jobs:
       - name: Check daily update
         id: daily
         env:
-          DAILY_LIMIT: ${{ github.event_name == 'workflow_dispatch' && inputs.max_daily_commits || 5 }}
+          DAILY_LIMIT: ${{ github.event_name == 'workflow_dispatch' && inputs.max_daily_commits || 6 }}
         run: |
           today="$(date -u +'%Y-%m-%d')"
           if [[ ! "$DAILY_LIMIT" =~ ^[1-9][0-9]?$ ]]; then
