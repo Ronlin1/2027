@@ -52,6 +52,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Annual Program Statement Grant (Tunisia) https://www2.fundsforngos.org/fellowships/call-for-applications-annual-program-statement-grant-tunisia/ JAN 5
 - [ ] Broad Summer Research Program 2027 in USA (Fully Funded) https://scholarshipscorner.website/broad-summer-research-program/ JAN 7
 - [ ] The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Cou... https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/ JAN 8
+- [ ] Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 https://opportunitydesk.org/2026/12/12/talents-for-future-program-2027/ JAN 8
+- [ ] Yenching Global Symposium (YGS) 2027 (Fully Funded) https://opportunityportal.info/yenching-global-symposium/ JAN 8
 
 </details>
 
