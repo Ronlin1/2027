@@ -13,6 +13,8 @@ The Daily Opportunity Tracker checks the same public RSS sources as the [2026 tr
 - [ ] Stanford University AI Governance Policy Fellowship 2027 in USA (Paid) https://scholarshipscorner.website/stanford-university-ai-governance-policy-fellowship/ JAN 1
 - [ ] OpenAI Nonprofit AI Engineering Fellowship https://www2.fundsforngos.org/fellowships/applications-open-for-openai-nonprofit-ai-engineering-fellowship/ JAN 3
 - [ ] Annual Program Statement Grant (Tunisia) https://www2.fundsforngos.org/fellowships/call-for-applications-annual-program-statement-grant-tunisia/ JAN 5
+- [ ] Broad Summer Research Program 2027 in USA (Fully Funded) https://scholarshipscorner.website/broad-summer-research-program/ JAN 7
+- [ ] The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Cou... https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/ JAN 8
 
 </details>
 
