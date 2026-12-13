@@ -11,6 +11,8 @@ The Daily Opportunity Tracker checks the same public RSS sources as the [2026 tr
 
 - [ ] The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals. https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals/ JAN 1
 - [ ] Stanford University AI Governance Policy Fellowship 2027 in USA (Paid) https://scholarshipscorner.website/stanford-university-ai-governance-policy-fellowship/ JAN 1
+- [ ] OpenAI Nonprofit AI Engineering Fellowship https://www2.fundsforngos.org/fellowships/applications-open-for-openai-nonprofit-ai-engineering-fellowship/ JAN 3
+- [ ] Annual Program Statement Grant (Tunisia) https://www2.fundsforngos.org/fellowships/call-for-applications-annual-program-statement-grant-tunisia/ JAN 5
 
 </details>
 
