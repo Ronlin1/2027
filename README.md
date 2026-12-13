@@ -1,3 +1,5 @@
+![Opportunities 2027](assets/opportunities-2027.png)
+
 # 2027 Opportunity Tracker
 
 ## Opportunities from my LinkedIn post
