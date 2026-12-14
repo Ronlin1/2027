@@ -60,6 +60,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] AIP Policy Innovation Fellowship 2027–2028 in the USA (Fully Funded) https://oyaop.com/opportunity/scholarships-and-fellowships/aip-policy-innovation-fellowship-2027-2028-in-the-usa-fully-funded/ JAN 5
 - [ ] Hungary Government Stipendium Hungaricum Scholarships 2027 (Fully Funded) https://opportunityportal.info/stipendium-hungaricum-scholarships-2027/ JAN 12
 - [ ] Request for Proposals: Entrepreneurship and Skills Referral Portal in Malawi https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi/ JAN 12
+- [ ] Nominations Open for Boyd N. Lyon Scholarship https://www2.fundsforngos.org/fellowships/boyd-n-lyon-nominations-open-for-boyd-n-lyon-scholarship-2027-supporting-sea-turtle-research/ JAN 12
+- [ ] United Nations Convention to Combat Desertification Land Hero 2027-2028 https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/ JAN 12
 
 </details>
 
