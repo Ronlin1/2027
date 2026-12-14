@@ -58,6 +58,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Submit Applications for NAIDOC Local – Large-Scale Grants (Australia) https://www2.fundsforngos.org/fellowships/submit-applications-for-naidoc-local-large-scale-grants-australia/ JAN 11
 - [ ] OpenAI Foundation Fellowship 2027 (Fully Funded) https://opportunityportal.info/openai-foundation-fellowship/ JAN 3
 - [ ] AIP Policy Innovation Fellowship 2027–2028 in the USA (Fully Funded) https://oyaop.com/opportunity/scholarships-and-fellowships/aip-policy-innovation-fellowship-2027-2028-in-the-usa-fully-funded/ JAN 5
+- [ ] Hungary Government Stipendium Hungaricum Scholarships 2027 (Fully Funded) https://opportunityportal.info/stipendium-hungaricum-scholarships-2027/ JAN 12
+- [ ] Request for Proposals: Entrepreneurship and Skills Referral Portal in Malawi https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi/ JAN 12
 
 </details>
 
