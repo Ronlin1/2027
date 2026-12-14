@@ -64,6 +64,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] United Nations Convention to Combat Desertification Land Hero 2027-2028 https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/ JAN 12
 - [ ] RFAs: Crighshane and Churchill Community Benefit Fund (United Kingdom) https://www2.fundsforngos.org/fellowships/rfas-crighshane-and-churchill-community-benefit-fund-united-kingdom/ JAN 4
 - [ ] The United Nations Convention to Combat Desertification Land Heroes Initiative 2027 https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/ JAN 12
+- [ ] NOVA Fellows Program 2027: Apply for a $100,000 Game Development Grant, Industry Mentorship and Global Reco... https://opportunitiesforyouth.org/2026/12/14/nova-fellows-program-2027-apply-for-a-100000-game-development-grant-industry-mentorship-and-global-recognition/ JAN 7
+- [ ] Prince Claus Fund Seed Award 2027 (€5,000 prize) https://opportunitydesk.org/2026/12/14/prince-claus-fund-seed-award-2027/ JAN 8
 
 </details>
 
