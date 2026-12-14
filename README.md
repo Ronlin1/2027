@@ -62,6 +62,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Request for Proposals: Entrepreneurship and Skills Referral Portal in Malawi https://www2.fundsforngos.org/fellowships/request-for-proposals-entrepreneurship-and-skills-referral-portal-in-malawi/ JAN 12
 - [ ] Nominations Open for Boyd N. Lyon Scholarship https://www2.fundsforngos.org/fellowships/boyd-n-lyon-nominations-open-for-boyd-n-lyon-scholarship-2027-supporting-sea-turtle-research/ JAN 12
 - [ ] United Nations Convention to Combat Desertification Land Hero 2027-2028 https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/ JAN 12
+- [ ] RFAs: Crighshane and Churchill Community Benefit Fund (United Kingdom) https://www2.fundsforngos.org/fellowships/rfas-crighshane-and-churchill-community-benefit-fund-united-kingdom/ JAN 4
+- [ ] The United Nations Convention to Combat Desertification Land Heroes Initiative 2027 https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/ JAN 12
 
 </details>
 
