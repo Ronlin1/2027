@@ -56,6 +56,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Yenching Global Symposium (YGS) 2027 (Fully Funded) https://opportunityportal.info/yenching-global-symposium/ JAN 8
 - [ ] World Press Photo Contest 2027 | Win Up to €11,000 https://scholarshipscorner.website/world-press-photo-contest/ JAN 10
 - [ ] Submit Applications for NAIDOC Local – Large-Scale Grants (Australia) https://www2.fundsforngos.org/fellowships/submit-applications-for-naidoc-local-large-scale-grants-australia/ JAN 11
+- [ ] OpenAI Foundation Fellowship 2027 (Fully Funded) https://opportunityportal.info/openai-foundation-fellowship/ JAN 3
+- [ ] AIP Policy Innovation Fellowship 2027–2028 in the USA (Fully Funded) https://oyaop.com/opportunity/scholarships-and-fellowships/aip-policy-innovation-fellowship-2027-2028-in-the-usa-fully-funded/ JAN 5
 
 </details>
 
