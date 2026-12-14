@@ -54,6 +54,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The Vienna BioCenter Summer School 2027 Talents for Future Program for Young Scientists from Developing Cou... https://www.opportunitiesforafricans.com/the-vienna-biocenter-summer-school-2027-talents-for-future-program/ JAN 8
 - [ ] Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 https://opportunitydesk.org/2026/12/12/talents-for-future-program-2027/ JAN 8
 - [ ] Yenching Global Symposium (YGS) 2027 (Fully Funded) https://opportunityportal.info/yenching-global-symposium/ JAN 8
+- [ ] World Press Photo Contest 2027 | Win Up to €11,000 https://scholarshipscorner.website/world-press-photo-contest/ JAN 10
+- [ ] Submit Applications for NAIDOC Local – Large-Scale Grants (Australia) https://www2.fundsforngos.org/fellowships/submit-applications-for-naidoc-local-large-scale-grants-australia/ JAN 11
 
 </details>
 
