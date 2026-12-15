@@ -72,6 +72,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] RFAs: Service Area Competition for Health Center (United States) https://www2.fundsforngos.org/individuals/rfas-service-area-competition-for-health-center-united-states/ JAN 5
 - [ ] MIT Climate & Energy Prize 2027 ($100,000+ in prize money) https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/ JAN 1
 - [ ] Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/ JAN 5
+- [ ] Global Democracy Fellowship 2027 in the United States | Fully Funded Leadership Programme for Democracy and... https://opportunitiesforyouth.org/2026/12/15/global-democracy-fellowship-2027-in-the-united-states-fully-funded-leadership-programme-for-democracy-and-civil-society-leaders/ JAN 5
+- [ ] CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine) https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine/ JAN 8
 
 </details>
 
