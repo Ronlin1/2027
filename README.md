@@ -74,6 +74,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/ JAN 5
 - [ ] Global Democracy Fellowship 2027 in the United States | Fully Funded Leadership Programme for Democracy and... https://opportunitiesforyouth.org/2026/12/15/global-democracy-fellowship-2027-in-the-united-states-fully-funded-leadership-programme-for-democracy-and-civil-society-leaders/ JAN 5
 - [ ] CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine) https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine/ JAN 8
+- [ ] Nominations Open: Seed Award for Emerging Artists and Cultural Practitioners https://www2.fundsforngos.org/fellowships/nominations-open-seed-award-for-emerging-artists-and-cultural-practitioners/ JAN 8
+- [ ] Submissions Open: Digital Arts Mentorship Scheme (Ireland) https://www2.fundsforngos.org/fellowships/submissions-open-digital-arts-mentorship-scheme-ireland/ JAN 8
 
 </details>
 
