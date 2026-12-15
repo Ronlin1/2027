@@ -70,6 +70,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF) https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/ JAN 14
 - [ ] CFAs: Service Area Competition – Health Center Program (United States) https://www2.fundsforngos.org/fellowships/cfas-service-area-competition-health-center-program-united-states/ JAN 5
 - [ ] RFAs: Service Area Competition for Health Center (United States) https://www2.fundsforngos.org/individuals/rfas-service-area-competition-for-health-center-united-states/ JAN 5
+- [ ] MIT Climate & Energy Prize 2027 ($100,000+ in prize money) https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/ JAN 1
+- [ ] Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/ JAN 5
 
 </details>
 
