@@ -68,6 +68,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Prince Claus Fund Seed Award 2027 (€5,000 prize) https://opportunitydesk.org/2026/12/14/prince-claus-fund-seed-award-2027/ JAN 8
 - [ ] Kye’s Climate Action Fund 2027 Grants: Apply for Up to $10,000 in Funding for Young Climate Scientists, Pol... https://opportunitiesforyouth.org/2026/12/14/kyes-climate-action-fund-2027-grants-apply-for-up-to-10000-in-funding-for-young-climate-scientists-policy-advocates-and-changemakers-in-the-united-states/ JAN 12
 - [ ] ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF) https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/ JAN 14
+- [ ] CFAs: Service Area Competition – Health Center Program (United States) https://www2.fundsforngos.org/fellowships/cfas-service-area-competition-health-center-program-united-states/ JAN 5
+- [ ] RFAs: Service Area Competition for Health Center (United States) https://www2.fundsforngos.org/individuals/rfas-service-area-competition-for-health-center-united-states/ JAN 5
 
 </details>
 
