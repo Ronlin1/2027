@@ -66,6 +66,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The United Nations Convention to Combat Desertification Land Heroes Initiative 2027 https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/ JAN 12
 - [ ] NOVA Fellows Program 2027: Apply for a $100,000 Game Development Grant, Industry Mentorship and Global Reco... https://opportunitiesforyouth.org/2026/12/14/nova-fellows-program-2027-apply-for-a-100000-game-development-grant-industry-mentorship-and-global-recognition/ JAN 7
 - [ ] Prince Claus Fund Seed Award 2027 (€5,000 prize) https://opportunitydesk.org/2026/12/14/prince-claus-fund-seed-award-2027/ JAN 8
+- [ ] Kye’s Climate Action Fund 2027 Grants: Apply for Up to $10,000 in Funding for Young Climate Scientists, Pol... https://opportunitiesforyouth.org/2026/12/14/kyes-climate-action-fund-2027-grants-apply-for-up-to-10000-in-funding-for-young-climate-scientists-policy-advocates-and-changemakers-in-the-united-states/ JAN 12
+- [ ] ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF) https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/ JAN 14
 
 </details>
 
