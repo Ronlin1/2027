@@ -82,6 +82,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Presidential Precinct Global Democracy Fellowship 2027 (Funded) https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/ JAN 5
 - [ ] Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available) https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/ JAN 1
 - [ ] Stanford AI Governance Lab Policy Fellow 2027 in USA (Paid) https://oyaop.com/opportunity/scholarships-and-fellowships/stanford-ai-governance-lab-policy-fellow-2027-in-usa-paid/ JAN 1
+- [ ] Indigenous Youth Biodiversity Workshop 2027 https://opportunitydesk.org/2026/12/16/indigenous-youth-biodiversity-workshop-2027/ JAN 1
+- [ ] European Central Bank Traineeships in Banking Supervision 2027: Apply for Four Opportunities in Frankfurt... https://opportunitiesforyouth.org/2026/12/16/european-central-bank-traineeships-in-banking-supervision-2027-apply-for-four-opportunities-in-frankfurt-germany/ JAN 8
 
 </details>
 
