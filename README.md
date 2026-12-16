@@ -80,6 +80,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] IIE Scholar Rescue Fund Fellowship 2027: International Fellowship for Threatened Professors, Researchers an... https://opportunitiesforyouth.org/2026/12/15/iie-scholar-rescue-fund-fellowship-2027-international-fellowship-for-threatened-professors-researchers-and-academics-worldwide-apply-by-january-10-2027/ JAN 7
 - [ ] Instituut Gak Fellowship 2027–2028 at NIAS: Five-Month Research Fellowship in Social Security and Labour Ma... https://opportunitiesforyouth.org/2026/12/16/instituut-gak-fellowship-2027-2028-at-nias-five-month-research-fellowship-in-social-security-and-labour-market-policy-apply-by-4-january-2027/ JAN 1
 - [ ] Presidential Precinct Global Democracy Fellowship 2027 (Funded) https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/ JAN 5
+- [ ] Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available) https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/ JAN 1
+- [ ] Stanford AI Governance Lab Policy Fellow 2027 in USA (Paid) https://oyaop.com/opportunity/scholarships-and-fellowships/stanford-ai-governance-lab-policy-fellow-2027-in-usa-paid/ JAN 1
 
 </details>
 
