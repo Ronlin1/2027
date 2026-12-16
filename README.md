@@ -86,6 +86,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] European Central Bank Traineeships in Banking Supervision 2027: Apply for Four Opportunities in Frankfurt... https://opportunitiesforyouth.org/2026/12/16/european-central-bank-traineeships-in-banking-supervision-2027-apply-for-four-opportunities-in-frankfurt-germany/ JAN 8
 - [ ] Generation Climate Europe Is Hiring a Project Officer, Capacity Building and Grantee Support – Earn €3,400... https://opportunitiesforyouth.org/2026/12/16/generation-climate-europe-is-hiring-a-project-officer-capacity-building-and-grantee-support-earn-e3400-monthly-in-a-remote-belgium-based-role/ JAN 7
 - [ ] WANEP Youth & Women, Peace and Security Fund 2027: Grants of up to DKK 5 Million for Peacebuilding Projects... https://opportunitiesforyouth.org/2026/12/16/wanep-youth-women-peace-and-security-fund-2027-grants-of-up-to-dkk-5-million-for-peacebuilding-projects-in-eight-west-african-countries/ JAN 9
+- [ ] Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK) https://www2.fundsforngos.org/fellowships/british-school-at-rome-fellowships-and-residencies-for-2027-8/ JAN 12
+- [ ] Presidential Precinct Corporate Leaders Program 2027 https://opportunitydesk.org/2026/12/16/presidential-precinct-corporate-leaders-program-2027/ JAN 12
 
 </details>
 
