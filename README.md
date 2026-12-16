@@ -76,6 +76,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine) https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine/ JAN 8
 - [ ] Nominations Open: Seed Award for Emerging Artists and Cultural Practitioners https://www2.fundsforngos.org/fellowships/nominations-open-seed-award-for-emerging-artists-and-cultural-practitioners/ JAN 8
 - [ ] Submissions Open: Digital Arts Mentorship Scheme (Ireland) https://www2.fundsforngos.org/fellowships/submissions-open-digital-arts-mentorship-scheme-ireland/ JAN 8
+- [ ] Indigenous Youth Biodiversity Workshop 2027 in the Philippines: Fully Funded Opportunity for Indigenous You... https://opportunitiesforyouth.org/2026/12/15/indigenous-youth-biodiversity-workshop-2027-in-the-philippines-fully-funded-opportunity-for-indigenous-youth-leaders-worldwide/ JAN 1
+- [ ] IIE Scholar Rescue Fund Fellowship 2027: International Fellowship for Threatened Professors, Researchers an... https://opportunitiesforyouth.org/2026/12/15/iie-scholar-rescue-fund-fellowship-2027-international-fellowship-for-threatened-professors-researchers-and-academics-worldwide-apply-by-january-10-2027/ JAN 7
 
 </details>
 
