@@ -78,6 +78,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Submissions Open: Digital Arts Mentorship Scheme (Ireland) https://www2.fundsforngos.org/fellowships/submissions-open-digital-arts-mentorship-scheme-ireland/ JAN 8
 - [ ] Indigenous Youth Biodiversity Workshop 2027 in the Philippines: Fully Funded Opportunity for Indigenous You... https://opportunitiesforyouth.org/2026/12/15/indigenous-youth-biodiversity-workshop-2027-in-the-philippines-fully-funded-opportunity-for-indigenous-youth-leaders-worldwide/ JAN 1
 - [ ] IIE Scholar Rescue Fund Fellowship 2027: International Fellowship for Threatened Professors, Researchers an... https://opportunitiesforyouth.org/2026/12/15/iie-scholar-rescue-fund-fellowship-2027-international-fellowship-for-threatened-professors-researchers-and-academics-worldwide-apply-by-january-10-2027/ JAN 7
+- [ ] Instituut Gak Fellowship 2027–2028 at NIAS: Five-Month Research Fellowship in Social Security and Labour Ma... https://opportunitiesforyouth.org/2026/12/16/instituut-gak-fellowship-2027-2028-at-nias-five-month-research-fellowship-in-social-security-and-labour-market-policy-apply-by-4-january-2027/ JAN 1
+- [ ] Presidential Precinct Global Democracy Fellowship 2027 (Funded) https://opportunitydesk.org/2026/12/16/presidential-precinct-global-democracy-fellowship-2027/ JAN 5
 
 </details>
 
