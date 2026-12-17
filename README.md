@@ -98,6 +98,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Applications Invited for Thriving Girls Fellowship https://www2.fundsforngos.org/fellowships/applications-invited-for-thriving-girls-fellowship/ JAN 8
 - [ ] the Aspen Institute Early Career Advisory Group 2027–2028: Earn $12,000 Through a Paid Youth Leadership Opp... https://opportunitiesforyouth.org/2026/12/17/apply-for-the-aspen-institute-early-career-advisory-group-2027-2028-earn-12000-through-a-paid-youth-leadership-opportunity-in-the-united-states/ JAN 8
 - [ ] Yenching Global Symposium 2027 in China | Fully Funded | YGS https://www.opportunitiescircle.com/yenching-global-symposium-in-china/ JAN 8
+- [ ] CFAs: Rauschenberg Medical Emergency Grants for Artists (US) https://www2.fundsforngos.org/fellowships/cfas-rauschenberg-medical-emergency-grants-for-artists-us/ JAN 9
+- [ ] IMLEX Erasmus Mundus Joint Master Scholarships 2027 (Fully Funded) https://opportunityportal.info/imlex-erasmus-mundus-joint-master/ JAN 10
 
 </details>
 
