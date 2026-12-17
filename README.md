@@ -92,6 +92,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] EU Delegation to Cabo Verde Funded Traineeship 2027: Apply for a Six-Month Political, Press and Information... https://opportunitiesforyouth.org/2026/12/16/eu-delegation-to-cabo-verde-funded-traineeship-2027-apply-for-a-six-month-political-press-and-information-internship/ JAN 12
 - [ ] NIG Summer Internship in Japan 2027 | Paid Internship https://scholarshipscorner.website/nig-summer-internship-in-japan/ JAN 1
 - [ ] The Vital Voices Visionaries Program 2027 https://www.opportunitiesforafricans.com/the-vital-voices-vv-visionaries-program-2027-for-emerging-women-leaders/ JAN 1
+- [ ] Vital Voices (VV) Visionaries Program 2027 https://opportunitydesk.org/2026/12/17/vital-voices-visionaries-program-2027/ JAN 1
+- [ ] Chongqing University Chinese Government Scholarship Scholarship 2027 https://opportunityportal.info/chongqing-university-chinese-government-scholarship/ JAN 5
 
 </details>
 
