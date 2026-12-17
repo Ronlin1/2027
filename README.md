@@ -96,6 +96,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Chongqing University Chinese Government Scholarship Scholarship 2027 https://opportunityportal.info/chongqing-university-chinese-government-scholarship/ JAN 5
 - [ ] Global Democracy Fellowship 2027 in USA (Fully Hosted) https://oyaop.com/opportunity/scholarships-and-fellowships/global-democracy-fellowship-2027-in-usa-fully-hosted/ JAN 5
 - [ ] Applications Invited for Thriving Girls Fellowship https://www2.fundsforngos.org/fellowships/applications-invited-for-thriving-girls-fellowship/ JAN 8
+- [ ] the Aspen Institute Early Career Advisory Group 2027–2028: Earn $12,000 Through a Paid Youth Leadership Opp... https://opportunitiesforyouth.org/2026/12/17/apply-for-the-aspen-institute-early-career-advisory-group-2027-2028-earn-12000-through-a-paid-youth-leadership-opportunity-in-the-united-states/ JAN 8
+- [ ] Yenching Global Symposium 2027 in China | Fully Funded | YGS https://www.opportunitiescircle.com/yenching-global-symposium-in-china/ JAN 8
 
 </details>
 
