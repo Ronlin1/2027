@@ -88,6 +88,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] WANEP Youth & Women, Peace and Security Fund 2027: Grants of up to DKK 5 Million for Peacebuilding Projects... https://opportunitiesforyouth.org/2026/12/16/wanep-youth-women-peace-and-security-fund-2027-grants-of-up-to-dkk-5-million-for-peacebuilding-projects-in-eight-west-african-countries/ JAN 9
 - [ ] Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK) https://www2.fundsforngos.org/fellowships/british-school-at-rome-fellowships-and-residencies-for-2027-8/ JAN 12
 - [ ] Presidential Precinct Corporate Leaders Program 2027 https://opportunitydesk.org/2026/12/16/presidential-precinct-corporate-leaders-program-2027/ JAN 12
+- [ ] Changemakers for Responsible Tech & AI 2026–2027: Apply for a Global Programme Supporting Innovators Buildi... https://opportunitiesforyouth.org/2026/12/16/changemakers-for-responsible-tech-ai-2026-2027-apply-for-a-global-programme-supporting-innovators-building-ethical-inclusive-and-sustainable-artificial-intelligence/ JAN 3
+- [ ] EU Delegation to Cabo Verde Funded Traineeship 2027: Apply for a Six-Month Political, Press and Information... https://opportunitiesforyouth.org/2026/12/16/eu-delegation-to-cabo-verde-funded-traineeship-2027-apply-for-a-six-month-political-press-and-information-internship/ JAN 12
 
 </details>
 
