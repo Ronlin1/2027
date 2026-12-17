@@ -94,6 +94,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The Vital Voices Visionaries Program 2027 https://www.opportunitiesforafricans.com/the-vital-voices-vv-visionaries-program-2027-for-emerging-women-leaders/ JAN 1
 - [ ] Vital Voices (VV) Visionaries Program 2027 https://opportunitydesk.org/2026/12/17/vital-voices-visionaries-program-2027/ JAN 1
 - [ ] Chongqing University Chinese Government Scholarship Scholarship 2027 https://opportunityportal.info/chongqing-university-chinese-government-scholarship/ JAN 5
+- [ ] Global Democracy Fellowship 2027 in USA (Fully Hosted) https://oyaop.com/opportunity/scholarships-and-fellowships/global-democracy-fellowship-2027-in-usa-fully-hosted/ JAN 5
+- [ ] Applications Invited for Thriving Girls Fellowship https://www2.fundsforngos.org/fellowships/applications-invited-for-thriving-girls-fellowship/ JAN 8
 
 </details>
 
