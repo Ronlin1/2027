@@ -106,6 +106,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Entries Open: International Bursary for Film and TV Postgraduate Studies https://www2.fundsforngos.org/fellowships/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa/ JAN 3
 - [ ] 2027 DKU Global Leaders Full Scholarship For International Students | Apply Now https://www.scholarshipregion.com/dku-global-leaders-full-scholarship/ JAN 1
 - [ ] AILA International Fellowship 2027 https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/ JAN 8
+- [ ] Westminster Foundation for Democracy Programme Manager, Africa Team 2027: UK-Based International Developmen... https://opportunitiesforyouth.org/2026/12/18/westminster-foundation-for-democracy-programme-manager-africa-team-2027-uk-based-international-development-job-paying-40000-per-year/ JAN 3
+- [ ] Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,40... https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/ JAN 4
 
 </details>
 
