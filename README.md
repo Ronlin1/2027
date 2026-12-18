@@ -108,6 +108,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] AILA International Fellowship 2027 https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/ JAN 8
 - [ ] Westminster Foundation for Democracy Programme Manager, Africa Team 2027: UK-Based International Developmen... https://opportunitiesforyouth.org/2026/12/18/westminster-foundation-for-democracy-programme-manager-africa-team-2027-uk-based-international-development-job-paying-40000-per-year/ JAN 3
 - [ ] Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,40... https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/ JAN 4
+- [ ] Submit Applications: SUSI Programme for Scholars (Vietnam) https://www2.fundsforngos.org/individuals/submit-applications-susi-programme-for-scholars-vietnam/ JAN 9
+- [ ] SPAR AI Safety Fellowship https://www2.fundsforngos.org/individuals/applications-open-for-spar-ai-safety-fellowship/ JAN 10
 
 </details>
 
