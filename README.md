@@ -104,6 +104,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] J-PAL Global Senior Policy Associate 2027: Join MIT’s Global Poverty Research Team in the United States – I... https://opportunitiesforyouth.org/2026/12/17/j-pal-global-senior-policy-associate-2027-join-mits-global-poverty-research-team-in-the-united-states-international-development-policy-research-and-evidence-based-advocacy-career/ JAN 1
 - [ ] Toyohashi University MEXT Japanese Government Scholarship 2027 (Fully Funded) https://opportunityportal.info/toyohashi-university-scholarship-2027/ JAN 1
 - [ ] Entries Open: International Bursary for Film and TV Postgraduate Studies https://www2.fundsforngos.org/fellowships/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa/ JAN 3
+- [ ] 2027 DKU Global Leaders Full Scholarship For International Students | Apply Now https://www.scholarshipregion.com/dku-global-leaders-full-scholarship/ JAN 1
+- [ ] AILA International Fellowship 2027 https://opportunitydesk.org/2026/12/18/aila-international-fellowship-2027/ JAN 8
 
 </details>
 
