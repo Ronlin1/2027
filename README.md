@@ -100,6 +100,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Yenching Global Symposium 2027 in China | Fully Funded | YGS https://www.opportunitiescircle.com/yenching-global-symposium-in-china/ JAN 8
 - [ ] CFAs: Rauschenberg Medical Emergency Grants for Artists (US) https://www2.fundsforngos.org/fellowships/cfas-rauschenberg-medical-emergency-grants-for-artists-us/ JAN 9
 - [ ] IMLEX Erasmus Mundus Joint Master Scholarships 2027 (Fully Funded) https://opportunityportal.info/imlex-erasmus-mundus-joint-master/ JAN 10
+- [ ] CFPs: ISEF Scholarship Intake for Higher Education (Nigeria) https://www2.fundsforngos.org/fellowships/isef-2027-scholarship-cfps-isef-scholarship-intake-for-higher-education-nigeria-supporting-nigerian-students-in-higher/ JAN 1
+- [ ] J-PAL Global Senior Policy Associate 2027: Join MIT’s Global Poverty Research Team in the United States – I... https://opportunitiesforyouth.org/2026/12/17/j-pal-global-senior-policy-associate-2027-join-mits-global-poverty-research-team-in-the-united-states-international-development-policy-research-and-evidence-based-advocacy-career/ JAN 1
 
 </details>
 
