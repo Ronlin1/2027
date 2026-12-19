@@ -112,6 +112,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] SPAR AI Safety Fellowship https://www2.fundsforngos.org/individuals/applications-open-for-spar-ai-safety-fellowship/ JAN 10
 - [ ] MIT Climate and Energy Prize 2027 | $100,000+ in Cash Prizes https://scholarshipscorner.website/mit-climate-energy-prize/ JAN 1
 - [ ] MIT Climate and Energy Prize 2027 | Win $100,000 Cash Prize https://www.opportunitiescircle.com/mit-climate-and-energy-prize/ JAN 1
+- [ ] Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Healt... https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/ JAN 2
+- [ ] Launch Your Career in Economics: UK Government Economic Service Degree Apprenticeship Programme 2027 – Earn... https://opportunitiesforyouth.org/2026/12/19/launch-your-career-in-economics-uk-government-economic-service-degree-apprenticeship-programme-2027-earn-a-fee-free-economics-degree-while-making-a-difference/ JAN 3
 
 </details>
 
