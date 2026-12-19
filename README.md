@@ -120,6 +120,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] NATO Assistant Jobs 2027: Multiple Administrative and Programme Support Positions in Brussels, Belgium – In... https://opportunitiesforyouth.org/2026/12/19/nato-assistant-jobs-2027-multiple-administrative-and-programme-support-positions-in-brussels-belgium-international-recruitment-and-reserve-lists/ JAN 17
 - [ ] NUS IRIS Research Internship in Singapore 2027 (Fully Funded) https://scholarshipscorner.website/nus-iris-research-internship-singapore/ JAN 5
 - [ ] Stipendium Hungaricum Scholarship 2027-2028 | Fully Funded | Study in Hungary https://scholarshipscorner.website/stipendium-hungaricum-scholarship/ JAN 12
+- [ ] University of Debrecen Stipendium Hungaricum Scholarship 2027 | Fully Funded https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/ JAN 12
+- [ ] University of Pecs Hungary Scholarship 2027 | Fully Funded https://scholarshipscorner.website/university-of-pecs-hungary-scholarship/ JAN 12
 
 </details>
 
