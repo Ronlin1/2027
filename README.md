@@ -114,6 +114,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] MIT Climate and Energy Prize 2027 | Win $100,000 Cash Prize https://www.opportunitiescircle.com/mit-climate-and-energy-prize/ JAN 1
 - [ ] Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Healt... https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/ JAN 2
 - [ ] Launch Your Career in Economics: UK Government Economic Service Degree Apprenticeship Programme 2027 – Earn... https://opportunitiesforyouth.org/2026/12/19/launch-your-career-in-economics-uk-government-economic-service-degree-apprenticeship-programme-2027-earn-a-fee-free-economics-degree-while-making-a-difference/ JAN 3
+- [ ] Ellen Johnson Sirleaf Center Amujae Initiative Cohort 6 https://opportunitydesk.org/2026/12/17/ellen-johnson-sirleaf-center-amujae-initiative-cohort-6/ JAN 12
+- [ ] Presidential Precinct Corporate Leaders Program 2027 in the USA https://oyaop.com/opportunity/scholarships-and-fellowships/presidential-precinct-corporate-leaders-program-2027-in-the-usa/ JAN 12
 
 </details>
 
