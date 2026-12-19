@@ -118,6 +118,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Presidential Precinct Corporate Leaders Program 2027 in the USA https://oyaop.com/opportunity/scholarships-and-fellowships/presidential-precinct-corporate-leaders-program-2027-in-the-usa/ JAN 12
 - [ ] ETH4D Faculty Exchange Grants 2027 at ETH Zurich, Switzerland https://oyaop.com/opportunity/exchange-programs/eth4d-faculty-exchange-grants-2027-at-eth-zurich-switzerland/ JAN 14
 - [ ] NATO Assistant Jobs 2027: Multiple Administrative and Programme Support Positions in Brussels, Belgium – In... https://opportunitiesforyouth.org/2026/12/19/nato-assistant-jobs-2027-multiple-administrative-and-programme-support-positions-in-brussels-belgium-international-recruitment-and-reserve-lists/ JAN 17
+- [ ] NUS IRIS Research Internship in Singapore 2027 (Fully Funded) https://scholarshipscorner.website/nus-iris-research-internship-singapore/ JAN 5
+- [ ] Stipendium Hungaricum Scholarship 2027-2028 | Fully Funded | Study in Hungary https://scholarshipscorner.website/stipendium-hungaricum-scholarship/ JAN 12
 
 </details>
 
