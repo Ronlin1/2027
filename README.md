@@ -110,6 +110,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,40... https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/ JAN 4
 - [ ] Submit Applications: SUSI Programme for Scholars (Vietnam) https://www2.fundsforngos.org/individuals/submit-applications-susi-programme-for-scholars-vietnam/ JAN 9
 - [ ] SPAR AI Safety Fellowship https://www2.fundsforngos.org/individuals/applications-open-for-spar-ai-safety-fellowship/ JAN 10
+- [ ] MIT Climate and Energy Prize 2027 | $100,000+ in Cash Prizes https://scholarshipscorner.website/mit-climate-energy-prize/ JAN 1
+- [ ] MIT Climate and Energy Prize 2027 | Win $100,000 Cash Prize https://www.opportunitiescircle.com/mit-climate-and-energy-prize/ JAN 1
 
 </details>
 
