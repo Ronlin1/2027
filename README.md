@@ -116,6 +116,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Launch Your Career in Economics: UK Government Economic Service Degree Apprenticeship Programme 2027 – Earn... https://opportunitiesforyouth.org/2026/12/19/launch-your-career-in-economics-uk-government-economic-service-degree-apprenticeship-programme-2027-earn-a-fee-free-economics-degree-while-making-a-difference/ JAN 3
 - [ ] Ellen Johnson Sirleaf Center Amujae Initiative Cohort 6 https://opportunitydesk.org/2026/12/17/ellen-johnson-sirleaf-center-amujae-initiative-cohort-6/ JAN 12
 - [ ] Presidential Precinct Corporate Leaders Program 2027 in the USA https://oyaop.com/opportunity/scholarships-and-fellowships/presidential-precinct-corporate-leaders-program-2027-in-the-usa/ JAN 12
+- [ ] ETH4D Faculty Exchange Grants 2027 at ETH Zurich, Switzerland https://oyaop.com/opportunity/exchange-programs/eth4d-faculty-exchange-grants-2027-at-eth-zurich-switzerland/ JAN 14
+- [ ] NATO Assistant Jobs 2027: Multiple Administrative and Programme Support Positions in Brussels, Belgium – In... https://opportunitiesforyouth.org/2026/12/19/nato-assistant-jobs-2027-multiple-administrative-and-programme-support-positions-in-brussels-belgium-international-recruitment-and-reserve-lists/ JAN 17
 
 </details>
 
