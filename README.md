@@ -128,6 +128,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Aalto University Excellence Scholarship 2027 in Finland https://www.opportunitiescircle.com/aalto-university-excellence-scholarship/ JAN 2
 - [ ] Master Mind Scholarship 2027 in Belgium for International Students https://scholarshipscorner.website/master-mind-scholarship-belgium/ JAN 12
 - [ ] University of Pecs Stipendium Hungaricum Scholarship 2027 (Fully Funded) https://opportunityportal.info/university-of-pecs-scholarships/ JAN 12
+- [ ] IRIS@NUS 2027 in Singapore – Fully Funded Research Internship at National University of Singapore https://oyaop.com/opportunity/internships/irisnus-2027-in-singapore-fully-funded-research-internship-at-national-university-of-singapore/ JAN 5
+- [ ] Yale University Summer Research Program 2027 in USA | Funded https://scholarshipscorner.website/yale-university-summer-research-program/ JAN 12
 
 </details>
 
