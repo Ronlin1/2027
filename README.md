@@ -122,6 +122,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Stipendium Hungaricum Scholarship 2027-2028 | Fully Funded | Study in Hungary https://scholarshipscorner.website/stipendium-hungaricum-scholarship/ JAN 12
 - [ ] University of Debrecen Stipendium Hungaricum Scholarship 2027 | Fully Funded https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/ JAN 12
 - [ ] University of Pecs Hungary Scholarship 2027 | Fully Funded https://scholarshipscorner.website/university-of-pecs-hungary-scholarship/ JAN 12
+- [ ] UNIDIR Women in AI Bootcamp 2027 in Nairobi, Kenya: Apply for a Free International Training Programme on Ar... https://opportunitiesforyouth.org/2026/12/18/unidir-women-in-ai-bootcamp-2027-in-nairobi-kenya-apply-for-a-free-international-training-programme-on-artificial-intelligence-military-applications-and-global-security/ JAN 17
+- [ ] Africa AiPreneur Prize 2027 ($200,000 grand prize) https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/ JAN 19
 
 </details>
 
