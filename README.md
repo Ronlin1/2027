@@ -130,6 +130,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] University of Pecs Stipendium Hungaricum Scholarship 2027 (Fully Funded) https://opportunityportal.info/university-of-pecs-scholarships/ JAN 12
 - [ ] IRIS@NUS 2027 in Singapore – Fully Funded Research Internship at National University of Singapore https://oyaop.com/opportunity/internships/irisnus-2027-in-singapore-fully-funded-research-internship-at-national-university-of-singapore/ JAN 5
 - [ ] Yale University Summer Research Program 2027 in USA | Funded https://scholarshipscorner.website/yale-university-summer-research-program/ JAN 12
+- [ ] Plan International USA Youth Advisory Board 2027: Apply for a Paid Youth Leadership and Advocacy Opportunity https://opportunitiesforyouth.org/2026/12/20/plan-international-usa-youth-advisory-board-2027-apply-for-a-paid-youth-leadership-and-advocacy-opportunity/ JAN 5
+- [ ] The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/ JAN 19
 
 </details>
 
