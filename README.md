@@ -132,6 +132,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Yale University Summer Research Program 2027 in USA | Funded https://scholarshipscorner.website/yale-university-summer-research-program/ JAN 12
 - [ ] Plan International USA Youth Advisory Board 2027: Apply for a Paid Youth Leadership and Advocacy Opportunity https://opportunitiesforyouth.org/2026/12/20/plan-international-usa-youth-advisory-board-2027-apply-for-a-paid-youth-leadership-and-advocacy-opportunity/ JAN 5
 - [ ] The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/ JAN 19
+- [ ] European Commission Sport Supports Grant 2027: Apply for Up to €400,000 to Support Young People Affected by... https://opportunitiesforyouth.org/2026/12/20/european-commission-sport-supports-grant-2027-apply-for-up-to-e400000-to-support-young-people-affected-by-war-and-humanitarian-crises/ JAN 4
+- [ ] IIASA Young Scientists Summer Program 2027: Fully Funded Research Grants Worth Approximately €5,100 Availab... https://opportunitiesforyouth.org/2026/12/20/iiasa-young-scientists-summer-program-yssp-2027-fully-funded-research-grants-worth-approximately-e5100-available-for-international-phd-students/ JAN 7
 
 </details>
 
