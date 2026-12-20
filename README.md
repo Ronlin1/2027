@@ -126,6 +126,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Africa AiPreneur Prize 2027 ($200,000 grand prize) https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/ JAN 19
 - [ ] NIG-INTERN 2027 in Japan – International Summer Research Internship https://oyaop.com/opportunity/internships/nig-intern-2027-in-japan-international-summer-research-internship/ JAN 1
 - [ ] Aalto University Excellence Scholarship 2027 in Finland https://www.opportunitiescircle.com/aalto-university-excellence-scholarship/ JAN 2
+- [ ] Master Mind Scholarship 2027 in Belgium for International Students https://scholarshipscorner.website/master-mind-scholarship-belgium/ JAN 12
+- [ ] University of Pecs Stipendium Hungaricum Scholarship 2027 (Fully Funded) https://opportunityportal.info/university-of-pecs-scholarships/ JAN 12
 
 </details>
 
