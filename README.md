@@ -142,6 +142,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Thriving Girls Fellowship Program 2027 ($5,000 grant) https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/ JAN 8
 - [ ] Civil Society Funding Opportunity 2027-2029 https://www2.fundsforngos.org/fellowships/call-for-applications-civil-society-funding-opportunity-2027-2029/ JAN 12
 - [ ] Public AI Policy Fellowship 2027 (up to $1,000) https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/ JAN 12
+- [ ] MEXT Teacher Training Scholarship 2027 in Japan (Fully Funded) https://scholarshipscorner.website/mext-teacher-training-scholarship/ JAN 10
+- [ ] University of Pecs Scholarship 2027 in Hungary | Stipendium Hungaricum | Fully Funded https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/ JAN 12
 
 </details>
 
