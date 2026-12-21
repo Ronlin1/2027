@@ -140,6 +140,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Emerson Collective Summer Internship Program 2027 https://opportunitydesk.org/2026/12/21/emerson-collective-summer-internship-program-2027/ JAN 2
 - [ ] Columbia SPS CUNY Fellowship 2027 (Funded) https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/ JAN 4
 - [ ] Thriving Girls Fellowship Program 2027 ($5,000 grant) https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/ JAN 8
+- [ ] Civil Society Funding Opportunity 2027-2029 https://www2.fundsforngos.org/fellowships/call-for-applications-civil-society-funding-opportunity-2027-2029/ JAN 12
+- [ ] Public AI Policy Fellowship 2027 (up to $1,000) https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/ JAN 12
 
 </details>
 
