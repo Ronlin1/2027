@@ -138,6 +138,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Call for Nominations: WRI Ross Center Prize for Cities https://www2.fundsforngos.org/fellowships/call-for-nominations-wri-ross-center-prize-for-cities/ JAN 10
 - [ ] Aalto University Master’s Scholarships 2027 in Finland – Study in Europe https://oyaop.com/opportunity/scholarships-and-fellowships/aalto-university-masters-scholarships-2027-in-finland-study-in-europe/ JAN 2
 - [ ] Emerson Collective Summer Internship Program 2027 https://opportunitydesk.org/2026/12/21/emerson-collective-summer-internship-program-2027/ JAN 2
+- [ ] Columbia SPS CUNY Fellowship 2027 (Funded) https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/ JAN 4
+- [ ] Thriving Girls Fellowship Program 2027 ($5,000 grant) https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/ JAN 8
 
 </details>
 
