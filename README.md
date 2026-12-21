@@ -134,6 +134,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The Cassava Technologies/AISCA Africa AiPreneur Prize 2027 https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/ JAN 19
 - [ ] European Commission Sport Supports Grant 2027: Apply for Up to €400,000 to Support Young People Affected by... https://opportunitiesforyouth.org/2026/12/20/european-commission-sport-supports-grant-2027-apply-for-up-to-e400000-to-support-young-people-affected-by-war-and-humanitarian-crises/ JAN 4
 - [ ] IIASA Young Scientists Summer Program 2027: Fully Funded Research Grants Worth Approximately €5,100 Availab... https://opportunitiesforyouth.org/2026/12/20/iiasa-young-scientists-summer-program-yssp-2027-fully-funded-research-grants-worth-approximately-e5100-available-for-international-phd-students/ JAN 7
+- [ ] 2027 Africa Climate Mobility Academy: Applications Open for African Researchers to Advance Climate Change... https://opportunitiesforyouth.org/2026/12/21/2027-africa-climate-mobility-academy-applications-open-for-african-researchers-to-advance-climate-change-migration-and-sustainable-development-research/ JAN 1
+- [ ] Call for Nominations: WRI Ross Center Prize for Cities https://www2.fundsforngos.org/fellowships/call-for-nominations-wri-ross-center-prize-for-cities/ JAN 10
 
 </details>
 
