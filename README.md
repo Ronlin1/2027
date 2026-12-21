@@ -136,6 +136,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] IIASA Young Scientists Summer Program 2027: Fully Funded Research Grants Worth Approximately €5,100 Availab... https://opportunitiesforyouth.org/2026/12/20/iiasa-young-scientists-summer-program-yssp-2027-fully-funded-research-grants-worth-approximately-e5100-available-for-international-phd-students/ JAN 7
 - [ ] 2027 Africa Climate Mobility Academy: Applications Open for African Researchers to Advance Climate Change... https://opportunitiesforyouth.org/2026/12/21/2027-africa-climate-mobility-academy-applications-open-for-african-researchers-to-advance-climate-change-migration-and-sustainable-development-research/ JAN 1
 - [ ] Call for Nominations: WRI Ross Center Prize for Cities https://www2.fundsforngos.org/fellowships/call-for-nominations-wri-ross-center-prize-for-cities/ JAN 10
+- [ ] Aalto University Master’s Scholarships 2027 in Finland – Study in Europe https://oyaop.com/opportunity/scholarships-and-fellowships/aalto-university-masters-scholarships-2027-in-finland-study-in-europe/ JAN 2
+- [ ] Emerson Collective Summer Internship Program 2027 https://opportunitydesk.org/2026/12/21/emerson-collective-summer-internship-program-2027/ JAN 2
 
 </details>
 
