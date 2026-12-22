@@ -144,6 +144,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Public AI Policy Fellowship 2027 (up to $1,000) https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/ JAN 12
 - [ ] MEXT Teacher Training Scholarship 2027 in Japan (Fully Funded) https://scholarshipscorner.website/mext-teacher-training-scholarship/ JAN 10
 - [ ] University of Pecs Scholarship 2027 in Hungary | Stipendium Hungaricum | Fully Funded https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/ JAN 12
+- [ ] OpenAI Forum Local Leads 2027: Volunteer Opportunity to Bring AI Conversations to Communities Across the Un... https://opportunitiesforyouth.org/2026/12/21/openai-forum-local-leads-2027-volunteer-opportunity-to-bring-ai-conversations-to-communities-across-the-united-states/ JAN 5
+- [ ] Youth Advisory Body 2027: Apply to Join the Global Health Hub Netherlands and Shape the Future of Global He... https://opportunitiesforyouth.org/2026/12/21/youth-advisory-body-2027-apply-to-join-the-global-health-hub-netherlands-and-shape-the-future-of-global-health/ JAN 7
 
 </details>
 
