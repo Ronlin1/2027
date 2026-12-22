@@ -152,6 +152,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Columbia SPS CUNY Fellowship 2027 in the USA – Fully Funded Master’s Scholarship https://oyaop.com/opportunity/scholarships-and-fellowships/columbia-sps-cuny-fellowship-2027-in-the-usa-fully-funded-masters-scholarship/ JAN 4
 - [ ] MATS Summer 2027 Fellowship – Fully Funded AI Research https://oyaop.com/opportunity/scholarships-and-fellowships/mats-summer-2027-fellowship-fully-funded-ai-research/ JAN 7
 - [ ] Entries Open for Binding Hook MSC Essay Competition https://www2.fundsforngos.org/fellowships/entries-open-for-binding-hook-msc-essay-competition/ JAN 8
+- [ ] 19th APNG Camp 2027 in Malaysia | No Application Fee https://scholarshipscorner.website/apng-camp/ JAN 1
+- [ ] The National Treasury Graduate Internship Programme 2027 https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/ JAN 12
 
 </details>
 
