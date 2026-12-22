@@ -148,6 +148,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Youth Advisory Body 2027: Apply to Join the Global Health Hub Netherlands and Shape the Future of Global He... https://opportunitiesforyouth.org/2026/12/21/youth-advisory-body-2027-apply-to-join-the-global-health-hub-netherlands-and-shape-the-future-of-global-health/ JAN 7
 - [ ] Constellations Fellowship 2027: Apply for Paid Remote Climate Change Fellowships Worldwide and Earn a $1,00... https://opportunitiesforyouth.org/2026/12/22/constellations-fellowship-2027-apply-for-paid-remote-climate-change-fellowships-worldwide-and-earn-a-1000-stipend/ JAN 1
 - [ ] Library of Congress Summer Internship 2027: Earn Up to $18.79 per Hour in a 10-Week U.S. Government Internship https://opportunitiesforyouth.org/2026/12/22/library-of-congress-summer-internship-2027-remote-earn-up-to-18-79-per-hour-in-a-10-week-u-s-government-internship/ JAN 1
+- [ ] UNFCCC Ocean and Climate Change Internship 2027 in Germany: Apply for a Six-Month UN Internship with a Mont... https://opportunitiesforyouth.org/2026/12/22/unfccc-ocean-and-climate-change-internship-2027-in-germany-apply-for-a-six-month-un-internship-with-a-monthly-stipend-of-eur-992/ JAN 1
+- [ ] Columbia SPS CUNY Fellowship 2027 in the USA – Fully Funded Master’s Scholarship https://oyaop.com/opportunity/scholarships-and-fellowships/columbia-sps-cuny-fellowship-2027-in-the-usa-fully-funded-masters-scholarship/ JAN 4
 
 </details>
 
