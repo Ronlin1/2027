@@ -150,6 +150,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Library of Congress Summer Internship 2027: Earn Up to $18.79 per Hour in a 10-Week U.S. Government Internship https://opportunitiesforyouth.org/2026/12/22/library-of-congress-summer-internship-2027-remote-earn-up-to-18-79-per-hour-in-a-10-week-u-s-government-internship/ JAN 1
 - [ ] UNFCCC Ocean and Climate Change Internship 2027 in Germany: Apply for a Six-Month UN Internship with a Mont... https://opportunitiesforyouth.org/2026/12/22/unfccc-ocean-and-climate-change-internship-2027-in-germany-apply-for-a-six-month-un-internship-with-a-monthly-stipend-of-eur-992/ JAN 1
 - [ ] Columbia SPS CUNY Fellowship 2027 in the USA – Fully Funded Master’s Scholarship https://oyaop.com/opportunity/scholarships-and-fellowships/columbia-sps-cuny-fellowship-2027-in-the-usa-fully-funded-masters-scholarship/ JAN 4
+- [ ] MATS Summer 2027 Fellowship – Fully Funded AI Research https://oyaop.com/opportunity/scholarships-and-fellowships/mats-summer-2027-fellowship-fully-funded-ai-research/ JAN 7
+- [ ] Entries Open for Binding Hook MSC Essay Competition https://www2.fundsforngos.org/fellowships/entries-open-for-binding-hook-msc-essay-competition/ JAN 8
 
 </details>
 
