@@ -146,6 +146,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] University of Pecs Scholarship 2027 in Hungary | Stipendium Hungaricum | Fully Funded https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/ JAN 12
 - [ ] OpenAI Forum Local Leads 2027: Volunteer Opportunity to Bring AI Conversations to Communities Across the Un... https://opportunitiesforyouth.org/2026/12/21/openai-forum-local-leads-2027-volunteer-opportunity-to-bring-ai-conversations-to-communities-across-the-united-states/ JAN 5
 - [ ] Youth Advisory Body 2027: Apply to Join the Global Health Hub Netherlands and Shape the Future of Global He... https://opportunitiesforyouth.org/2026/12/21/youth-advisory-body-2027-apply-to-join-the-global-health-hub-netherlands-and-shape-the-future-of-global-health/ JAN 7
+- [ ] Constellations Fellowship 2027: Apply for Paid Remote Climate Change Fellowships Worldwide and Earn a $1,00... https://opportunitiesforyouth.org/2026/12/22/constellations-fellowship-2027-apply-for-paid-remote-climate-change-fellowships-worldwide-and-earn-a-1000-stipend/ JAN 1
+- [ ] Library of Congress Summer Internship 2027: Earn Up to $18.79 per Hour in a 10-Week U.S. Government Internship https://opportunitiesforyouth.org/2026/12/22/library-of-congress-summer-internship-2027-remote-earn-up-to-18-79-per-hour-in-a-10-week-u-s-government-internship/ JAN 1
 
 </details>
 
