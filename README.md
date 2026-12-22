@@ -154,6 +154,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Entries Open for Binding Hook MSC Essay Competition https://www2.fundsforngos.org/fellowships/entries-open-for-binding-hook-msc-essay-competition/ JAN 8
 - [ ] 19th APNG Camp 2027 in Malaysia | No Application Fee https://scholarshipscorner.website/apng-camp/ JAN 1
 - [ ] The National Treasury Graduate Internship Programme 2027 https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/ JAN 12
+- [ ] SAKSHAM NARI Cohort III for Women (Nepal) https://www2.fundsforngos.org/fellowships/call-for-applications-saksham-nari-cohort-iii-for-women-nepal/ JAN 12
+- [ ] Submit Applications for Steve Biko and Black Consciousness Movement https://www2.fundsforngos.org/fellowships/submit-applications-for-steve-biko-and-black-consciousness-movement-south-africa/ JAN 12
 
 </details>
 
