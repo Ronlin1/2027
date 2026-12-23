@@ -162,6 +162,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] MATS Summer Research Fellowship 2027 in the USA and UK | Fully Funded https://scholarshipscorner.website/mats-summer-program/ JAN 7
 - [ ] The Paradigm Initiative PIN@20 Essay Competition for young Africans. https://www.opportunitiesforafricans.com/the-paradigm-initiative-pin20-essay-competition-for-young-africans/ JAN 5
 - [ ] Youth Ambassadors Program 2027: Fully Funded International Exchange Opportunities for U.S. High School Stud... https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/ JAN 12
+- [ ] EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Sc... https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/ JAN 14
+- [ ] GIZ Civil Society Gender Equality Forum 2027: Call for Expressions of Interest for Serbian Organisations |... https://opportunitiesforyouth.org/2026/12/23/giz-civil-society-gender-equality-forum-2027-call-for-expressions-of-interest-for-serbian-organisations-berlin-process/ JAN 16
 
 </details>
 
