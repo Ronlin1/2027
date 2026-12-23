@@ -166,6 +166,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] GIZ Civil Society Gender Equality Forum 2027: Call for Expressions of Interest for Serbian Organisations |... https://opportunitiesforyouth.org/2026/12/23/giz-civil-society-gender-equality-forum-2027-call-for-expressions-of-interest-for-serbian-organisations-berlin-process/ JAN 16
 - [ ] British Council English Language Assistants Programme 2027–2028: Paid Teaching Opportunities Abroad https://opportunitiesforyouth.org/2026/12/23/british-council-english-language-assistants-programme-2027-2028-paid-teaching-opportunities-abroad/ JAN 25
 - [ ] Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028 https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/ JAN 28
+- [ ] Canadian Water Resources Association Scholarships 2027: Apply for Graduate Funding Worth Up to $5,000 in Ca... https://opportunitiesforyouth.org/2026/12/23/canadian-water-resources-association-cwra-scholarships-2027-apply-for-graduate-funding-worth-up-to-5000-in-canada/ JAN 28
+- [ ] OHCHR Minorities Fellowship Program 2027 in Switzerland and Italy | Fully Funded https://scholarshipscorner.website/ohchr-minorities-fellowship-program/ JAN 28
 
 </details>
 
