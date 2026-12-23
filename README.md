@@ -156,6 +156,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The National Treasury Graduate Internship Programme 2027 https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/ JAN 12
 - [ ] SAKSHAM NARI Cohort III for Women (Nepal) https://www2.fundsforngos.org/fellowships/call-for-applications-saksham-nari-cohort-iii-for-women-nepal/ JAN 12
 - [ ] Submit Applications for Steve Biko and Black Consciousness Movement https://www2.fundsforngos.org/fellowships/submit-applications-for-steve-biko-and-black-consciousness-movement-south-africa/ JAN 12
+- [ ] 50+ Grant Opportunities from UNICEF, UNESCO, UNDP & Other UN Agencies https://www2.fundsforngos.org/listing/50-grant-opportunities-from-unicef-unesco-undp-other-un-agencies/ JAN 1
+- [ ] The Africa Centre for Energy Policy Next Generation Resource Governance Leaders Program Cohort 12 for young... https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/ JAN 15
 
 </details>
 
