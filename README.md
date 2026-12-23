@@ -160,6 +160,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The Africa Centre for Energy Policy Next Generation Resource Governance Leaders Program Cohort 12 for young... https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/ JAN 15
 - [ ] HKU Summer Research Programme 2027 for International Students | Fully Funded https://www.scholarshipregion.com/university-of-hong-kong-summer-internship/ JAN 1
 - [ ] MATS Summer Research Fellowship 2027 in the USA and UK | Fully Funded https://scholarshipscorner.website/mats-summer-program/ JAN 7
+- [ ] The Paradigm Initiative PIN@20 Essay Competition for young Africans. https://www.opportunitiesforafricans.com/the-paradigm-initiative-pin20-essay-competition-for-young-africans/ JAN 5
+- [ ] Youth Ambassadors Program 2027: Fully Funded International Exchange Opportunities for U.S. High School Stud... https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/ JAN 12
 
 </details>
 
