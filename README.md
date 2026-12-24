@@ -172,6 +172,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] ACEP Next Generation Resource Governance Leaders Program 2027 https://opportunitydesk.org/2026/12/24/acep-next-generation-resource-governance-leaders-program-2027/ JAN 15
 - [ ] UNIDIR Women in AI Bootcamp 2027 https://opportunitydesk.org/2026/12/24/unidir-women-in-ai-bootcamp-2027/ JAN 17
 - [ ] Broadbent Institute Emerging Leaders Program 2027 https://opportunitydesk.org/2026/12/24/broadbent-institute-emerging-leaders-program-2027/ JAN 19
+- [ ] 19th APNG Camp Fellowship 2027 in Malaysia – Fully Funded Opportunity https://oyaop.com/opportunity/exchange-programs/19th-apng-camp-fellowship-2027-in-malaysia-fully-funded-opportunity/ JAN 1
+- [ ] Thriving Girls Fellowship 2027 – USD 5,000 Research Grant for African Women https://oyaop.com/opportunity/scholarships-and-fellowships/thriving-girls-fellowship-2027-usd-5000-research-grant-for-african-women/ JAN 8
 
 </details>
 
