@@ -170,6 +170,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] OHCHR Minorities Fellowship Program 2027 in Switzerland and Italy | Fully Funded https://scholarshipscorner.website/ohchr-minorities-fellowship-program/ JAN 28
 - [ ] PIN@20 Essay Competition 2027 ($1,500 prize) https://opportunitydesk.org/2026/12/24/pin20-essay-competition-2027/ JAN 5
 - [ ] ACEP Next Generation Resource Governance Leaders Program 2027 https://opportunitydesk.org/2026/12/24/acep-next-generation-resource-governance-leaders-program-2027/ JAN 15
+- [ ] UNIDIR Women in AI Bootcamp 2027 https://opportunitydesk.org/2026/12/24/unidir-women-in-ai-bootcamp-2027/ JAN 17
+- [ ] Broadbent Institute Emerging Leaders Program 2027 https://opportunitydesk.org/2026/12/24/broadbent-institute-emerging-leaders-program-2027/ JAN 19
 
 </details>
 
