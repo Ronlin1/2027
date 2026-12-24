@@ -178,6 +178,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] BlueDot Impact Deep Field Fellowship 2027 in the USA: Fully Funded AI Safety Fellowship with $10,000 Stipen... https://opportunitiesforyouth.org/2026/12/24/bluedot-impact-deep-field-fellowship-2027-in-the-usa-fully-funded-ai-safety-fellowship-with-10000-stipend-flights-and-accommodation/ JAN 21
 - [ ] CYBERSURE Erasmus Mundus Scholarship 2027 | Fully Funded https://www.scholarshipregion.com/cybersure-erasmus-mundus-scholarship/ JAN 1
 - [ ] NUS IRIS Internship 2027 in Singapore https://www.opportunitiescircle.com/nus-iris-internship/ JAN 5
+- [ ] Taiwan International Internship Program 2027 – Paid Research Internship in Taiwan https://oyaop.com/opportunity/internships/taiwan-international-internship-program-tiip-2027-paid-research-internship-in-taiwan/ JAN 12
+- [ ] Tianjin University CSC Scholarship 2027 (Fully Funded, Type B) https://opportunityportal.info/tianjin-university-csc-scholarship/ JAN 12
 
 </details>
 
