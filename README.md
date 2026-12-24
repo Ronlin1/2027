@@ -168,6 +168,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028 https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/ JAN 28
 - [ ] Canadian Water Resources Association Scholarships 2027: Apply for Graduate Funding Worth Up to $5,000 in Ca... https://opportunitiesforyouth.org/2026/12/23/canadian-water-resources-association-cwra-scholarships-2027-apply-for-graduate-funding-worth-up-to-5000-in-canada/ JAN 28
 - [ ] OHCHR Minorities Fellowship Program 2027 in Switzerland and Italy | Fully Funded https://scholarshipscorner.website/ohchr-minorities-fellowship-program/ JAN 28
+- [ ] PIN@20 Essay Competition 2027 ($1,500 prize) https://opportunitydesk.org/2026/12/24/pin20-essay-competition-2027/ JAN 5
+- [ ] ACEP Next Generation Resource Governance Leaders Program 2027 https://opportunitydesk.org/2026/12/24/acep-next-generation-resource-governance-leaders-program-2027/ JAN 15
 
 </details>
 
