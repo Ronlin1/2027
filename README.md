@@ -182,6 +182,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Tianjin University CSC Scholarship 2027 (Fully Funded, Type B) https://opportunityportal.info/tianjin-university-csc-scholarship/ JAN 12
 - [ ] Constellations Fellowship Spring 2027 ($1,000 stipend) https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/ JAN 1
 - [ ] Elevate Africa Fellowship 2027 for African Professionals https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027/ JAN 1
+- [ ] Ida B. Wells Society Investigative Reporting Internship Program 2027 https://opportunitydesk.org/2026/12/25/ida-b-wells-society-investigative-reporting-internship-program-2027/ JAN 1
+- [ ] Women & Girls Accelerator Program (W-GAP) 2027 https://opportunitydesk.org/2026/12/25/women-girls-accelerator-program-2027/ JAN 1
 
 </details>
 
