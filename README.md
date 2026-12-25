@@ -190,6 +190,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] BlueDot Impact Deep Field Fellowship 2027 https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/ JAN 21
 - [ ] Youth Ambassadors Program 2027 in the USA – Fully Funded Exchange Program https://oyaop.com/opportunity/exchange-programs/youth-ambassadors-program-2027-in-the-usa-fully-funded-exchange-program/ JAN 12
 - [ ] Broadbent Institute Emerging Leaders Program 2027 in Canada https://oyaop.com/opportunity/exchange-programs/broadbent-institute-emerging-leaders-program-2027-in-canada/ JAN 19
+- [ ] Renaissance Energy SIWES Internship Program 2027 | How To Apply https://www.scholarshipregion.com/renaissance-energy-siwes-it-program/ JAN 14
+- [ ] Columbia University Human Rights Essay Contest 2027 – Win Up to USD 700 https://oyaop.com/opportunity/competitions-and-awards/columbia-university-human-rights-essay-contest-2027-win-up-to-usd-700/ JAN 19
 
 </details>
 
