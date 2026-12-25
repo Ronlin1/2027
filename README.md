@@ -180,6 +180,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] NUS IRIS Internship 2027 in Singapore https://www.opportunitiescircle.com/nus-iris-internship/ JAN 5
 - [ ] Taiwan International Internship Program 2027 – Paid Research Internship in Taiwan https://oyaop.com/opportunity/internships/taiwan-international-internship-program-tiip-2027-paid-research-internship-in-taiwan/ JAN 12
 - [ ] Tianjin University CSC Scholarship 2027 (Fully Funded, Type B) https://opportunityportal.info/tianjin-university-csc-scholarship/ JAN 12
+- [ ] Constellations Fellowship Spring 2027 ($1,000 stipend) https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/ JAN 1
+- [ ] Elevate Africa Fellowship 2027 for African Professionals https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027/ JAN 1
 
 </details>
 
