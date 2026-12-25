@@ -188,6 +188,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Taiwan International Internship Program 2027 | Paid Internship https://scholarshipscorner.website/taiwan-international-internship-program/ JAN 12
 - [ ] Hospital Partnerships Alliance Global Innovation Challenge 2027 https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/ JAN 14
 - [ ] BlueDot Impact Deep Field Fellowship 2027 https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/ JAN 21
+- [ ] Youth Ambassadors Program 2027 in the USA – Fully Funded Exchange Program https://oyaop.com/opportunity/exchange-programs/youth-ambassadors-program-2027-in-the-usa-fully-funded-exchange-program/ JAN 12
+- [ ] Broadbent Institute Emerging Leaders Program 2027 in Canada https://oyaop.com/opportunity/exchange-programs/broadbent-institute-emerging-leaders-program-2027-in-canada/ JAN 19
 
 </details>
 
