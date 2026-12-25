@@ -186,6 +186,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Women & Girls Accelerator Program (W-GAP) 2027 https://opportunitydesk.org/2026/12/25/women-girls-accelerator-program-2027/ JAN 1
 - [ ] Commonwealth Secretariat Data and Policy Analyst Job 2027: Earn £57,554 Per Year in London https://opportunitiesforyouth.org/2026/12/25/commonwealth-secretariat-data-and-policy-analyst-job-2027-earn-57554-per-year-in-london/ JAN 5
 - [ ] Taiwan International Internship Program 2027 | Paid Internship https://scholarshipscorner.website/taiwan-international-internship-program/ JAN 12
+- [ ] Hospital Partnerships Alliance Global Innovation Challenge 2027 https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/ JAN 14
+- [ ] BlueDot Impact Deep Field Fellowship 2027 https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/ JAN 21
 
 </details>
 
