@@ -203,3 +203,11 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 
 </details>
 
+<details open>
+ <summary><h2> FEB :sparkles: </h2></summary>
+
+- [ ] Future Action Conference 2027 in Hungary | FAC Hungary https://scholarshipscorner.website/future-action-conference-hungary/ FEB 12
+- [ ] University of Leeds International Excellence Scholarships 2027 | How To Apply https://www.scholarshipregion.com/leeds-international-excellence/ FEB 25
+
+</details>
+
