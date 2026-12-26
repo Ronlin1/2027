@@ -192,6 +192,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Broadbent Institute Emerging Leaders Program 2027 in Canada https://oyaop.com/opportunity/exchange-programs/broadbent-institute-emerging-leaders-program-2027-in-canada/ JAN 19
 - [ ] Renaissance Energy SIWES Internship Program 2027 | How To Apply https://www.scholarshipregion.com/renaissance-energy-siwes-it-program/ JAN 14
 - [ ] Columbia University Human Rights Essay Contest 2027 – Win Up to USD 700 https://oyaop.com/opportunity/competitions-and-awards/columbia-university-human-rights-essay-contest-2027-win-up-to-usd-700/ JAN 19
+- [ ] BlueDot Impact Deep Field Fellowship in USA 2027 | Fully Funded https://www.scholarshipregion.com/bluedot-impact-deep-field-fellowship/ JAN 21
+- [ ] The AIJN Investigative Story Grants and Mentorship Programme 2027 https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027/ JAN 22
 
 </details>
 
