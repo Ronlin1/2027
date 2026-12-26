@@ -194,6 +194,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Columbia University Human Rights Essay Contest 2027 – Win Up to USD 700 https://oyaop.com/opportunity/competitions-and-awards/columbia-university-human-rights-essay-contest-2027-win-up-to-usd-700/ JAN 19
 - [ ] BlueDot Impact Deep Field Fellowship in USA 2027 | Fully Funded https://www.scholarshipregion.com/bluedot-impact-deep-field-fellowship/ JAN 21
 - [ ] The AIJN Investigative Story Grants and Mentorship Programme 2027 https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027/ JAN 22
+- [ ] AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000) https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027/ JAN 22
+- [ ] Physical AI Fellowship 2027 for Startups https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/ JAN 26
 
 </details>
 
