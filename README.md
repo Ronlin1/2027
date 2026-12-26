@@ -198,6 +198,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Physical AI Fellowship 2027 for Startups https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/ JAN 26
 - [ ] OECD Internship Programme 2027 in France: Paid Internship Opportunities in Anti-Corruption, Public Integrit... https://opportunitiesforyouth.org/2026/12/26/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/ JAN 12
 - [ ] Aalto Summer Research Program 2027 in Finland | Paid Summer Internship https://scholarshipscorner.website/aalto-summer-research-program/ JAN 28
+- [ ] The Public Health Emergency Preparedness, Response and Recovery Fellowship Program 2027 https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/ JAN 28
+- [ ] The West Africa Regional Public Health Emergency Management Intermediate Training Program 2027 https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/ JAN 28
 
 </details>
 
