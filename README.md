@@ -208,6 +208,14 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 
 - [ ] Future Action Conference 2027 in Hungary | FAC Hungary https://scholarshipscorner.website/future-action-conference-hungary/ FEB 12
 - [ ] University of Leeds International Excellence Scholarships 2027 | How To Apply https://www.scholarshipregion.com/leeds-international-excellence/ FEB 25
+- [ ] University of St Andrews Global Fellowship 2027–28 in the UK | Funded https://scholarshipscorner.website/university-of-st-andrews-global-fellowship/ FEB 26
+
+</details>
+
+<details open>
+ <summary><h2> MAR :sparkles: </h2></summary>
+
+- [ ] Northeast Agricultural University Chinese Government Scholarship 2027 https://opportunityportal.info/northeast-agricultural-university-chinese-government-scholarship/ MAR 12
 
 </details>
 
