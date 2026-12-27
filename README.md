@@ -239,3 +239,11 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 
 </details>
 
+<details open>
+ <summary><h2> AUG :sparkles: </h2></summary>
+
+- [ ] Call for EOIs: Strengthening Remedial Learning for Grades 6-8 (India) https://www2.fundsforngos.org/fellowships/call-for-eois-strengthening-remedial-learning-for-grades-6-8-india/ AUG 28
+- [ ] FM Kirby Foundation Summer Internship Program 2027 https://www.opportunitiescircle.com/fm-kirby-foundation-summer-internship-program/ AUG 31
+
+</details>
+
