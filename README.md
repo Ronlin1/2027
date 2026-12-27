@@ -220,6 +220,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
  <summary><h2> MAR :sparkles: </h2></summary>
 
 - [ ] Northeast Agricultural University Chinese Government Scholarship 2027 https://opportunityportal.info/northeast-agricultural-university-chinese-government-scholarship/ MAR 12
+- [ ] FuSEP Summer Exchange Program in China 2027 | Funded https://scholarshipscorner.website/fusep-summer-exchange-program/ MAR 17
+- [ ] World Youth Leadership Conference (WYLC) 2027 in Bangkok, Thailand https://oyaop.com/opportunity/conferences/world-youth-leadership-conference-wylc-2027-in-bangkok-thailand/ MAR 25
 
 </details>
 
