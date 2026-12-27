@@ -200,6 +200,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Aalto Summer Research Program 2027 in Finland | Paid Summer Internship https://scholarshipscorner.website/aalto-summer-research-program/ JAN 28
 - [ ] The Public Health Emergency Preparedness, Response and Recovery Fellowship Program 2027 https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/ JAN 28
 - [ ] The West Africa Regional Public Health Emergency Management Intermediate Training Program 2027 https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/ JAN 28
+- [ ] Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/ JAN 2
+- [ ] Istanbul 2027 European Games Volunteer Program | 11000 Volunteers https://scholarshipscorner.website/istanbul-2027-european-games-volunteer-program/ JAN 12
 
 </details>
 
