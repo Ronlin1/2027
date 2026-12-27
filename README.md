@@ -225,3 +225,17 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 
 </details>
 
+<details open>
+ <summary><h2> MAY :sparkles: </h2></summary>
+
+- [ ] Aziz Foundation Masters Scholarships 2027/28 in the UK – 100% Tuition Fee Scholarships for British Muslim S... https://opportunitiesforyouth.org/2026/12/24/aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarships-for-british-muslim-students/ MAY 4
+
+</details>
+
+<details open>
+ <summary><h2> JUL :sparkles: </h2></summary>
+
+- [ ] University of St Andrews Global Fellowship 2027-28 in UK https://www.opportunitiescircle.com/university-of-st-andrews-global-fellowship/ JUL 29
+
+</details>
+
