@@ -202,6 +202,7 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The West Africa Regional Public Health Emergency Management Intermediate Training Program 2027 https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/ JAN 28
 - [ ] Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/ JAN 2
 - [ ] Istanbul 2027 European Games Volunteer Program | 11000 Volunteers https://scholarshipscorner.website/istanbul-2027-european-games-volunteer-program/ JAN 12
+- [ ] 2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling. https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/ JAN 5
 
 </details>
 
@@ -211,6 +212,7 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Future Action Conference 2027 in Hungary | FAC Hungary https://scholarshipscorner.website/future-action-conference-hungary/ FEB 12
 - [ ] University of Leeds International Excellence Scholarships 2027 | How To Apply https://www.scholarshipregion.com/leeds-international-excellence/ FEB 25
 - [ ] University of St Andrews Global Fellowship 2027–28 in the UK | Funded https://scholarshipscorner.website/university-of-st-andrews-global-fellowship/ FEB 26
+- [ ] EUI Leadership Program in Italy 2027-2028 | Fully Funded https://scholarshipscorner.website/eui-leadership-program/ FEB 19
 
 </details>
 
