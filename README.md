@@ -247,3 +247,10 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 
 </details>
 
+<details open>
+ <summary><h2> DEC :sparkles: </h2></summary>
+
+- [ ] NSTC International Internship 2027 in Taiwan | Paid Internships https://www.opportunitiescircle.com/nstc-international-internship/ DEC 28
+
+</details>
+
