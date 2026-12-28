@@ -203,6 +203,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/ JAN 2
 - [ ] Istanbul 2027 European Games Volunteer Program | 11000 Volunteers https://scholarshipscorner.website/istanbul-2027-european-games-volunteer-program/ JAN 12
 - [ ] 2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling. https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/ JAN 5
+- [ ] Climate Curve Constellations Fellowship 2027 – Remote Climate Fellowship and Internship Opportunities https://oyaop.com/opportunity/scholarships-and-fellowships/climate-curve-constellations-fellowship-2027-remote-climate-fellowship-and-internship-opportunities/ JAN 1
+- [ ] Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova) https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/ JAN 7
 
 </details>
 
