@@ -211,6 +211,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] 2027 ICFJ/ONE Michael Elliott Award for Excellence in African Storytelling. https://www.opportunitiesforafricans.com/2027-icfj-one-michael-elliott-award-for-excellence-in-african-storytelling/ JAN 5
 - [ ] Climate Curve Constellations Fellowship 2027 – Remote Climate Fellowship and Internship Opportunities https://oyaop.com/opportunity/scholarships-and-fellowships/climate-curve-constellations-fellowship-2027-remote-climate-fellowship-and-internship-opportunities/ JAN 1
 - [ ] Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova) https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/ JAN 7
+- [ ] National Media Awards Foundation BIPOC Mentorship Program 2027 https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027/ JAN 1
+- [ ] Michael Elliott Award for Excellence in African Storytelling 2027 https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027/ JAN 5
 
 </details>
 
