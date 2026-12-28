@@ -213,6 +213,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Call for Proposals: Study of the U.S. Institutes for Scholars (Moldova) https://www2.fundsforngos.org/fellowships/call-for-proposals-study-of-the-u-s-institutes-for-scholars-moldova/ JAN 7
 - [ ] National Media Awards Foundation BIPOC Mentorship Program 2027 https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027/ JAN 1
 - [ ] Michael Elliott Award for Excellence in African Storytelling 2027 https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027/ JAN 5
+- [ ] Qedway JAMB UTME Scholarship 2027 | How To Apply https://www.scholarshipregion.com/qedway-jamb-utme-scholarship/ JAN 5
+- [ ] The Earth Prize: A Global Environmental Sustainability Competition for Students https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/ JAN 7
 
 </details>
 
