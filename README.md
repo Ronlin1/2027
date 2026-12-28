@@ -2,6 +2,12 @@
 
 # 2027 Opportunity Tracker
 
+## AI fellowship opportunities — January 2027
+
+[**AI Fellowships 2027 — funded programmes, deadlines, application links and watchlist**](AI_FELLOWSHIPS_2027.md)
+
+Curated 28 December 2026. Follow [atuhaire.com/connect](https://atuhaire.com/connect) for more opportunities. Confirm deadlines and eligibility with the organisers.
+
 ## Opportunities from my LinkedIn post
 
 These dates come from the post. Check the linked programme for eligibility, application windows and any deadline changes.
