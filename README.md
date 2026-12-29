@@ -221,6 +221,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] West Africa Regional Public Health Emergency Management Intermediate Training 2027 https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027/ JAN 28
 - [ ] Commonwealth Young Leaders Fellowship 2027 https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/ JAN 2
 - [ ] Erasmus Mundus EACH Scholarship 2027 | Fully Funded https://scholarshipscorner.website/erasmus-mundus-each-scholarship/ JAN 2
+- [ ] Istituto Svizzero Residencies 2027/2028: Apply for Creative and Academic Residency Opportunities in Rome, M... https://opportunitiesforyouth.org/2026/12/29/istituto-svizzero-residencies-2027-2028-apply-for-creative-and-academic-residency-opportunities-in-rome-milan-and-palermo-italy/ JAN 14
+- [ ] Renaissance Africa Energy Internship 2027 https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/ JAN 14
 
 </details>
 
