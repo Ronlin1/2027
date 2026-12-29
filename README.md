@@ -229,6 +229,7 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] University of Leeds International Excellence Scholarships 2027 | How To Apply https://www.scholarshipregion.com/leeds-international-excellence/ FEB 25
 - [ ] University of St Andrews Global Fellowship 2027–28 in the UK | Funded https://scholarshipscorner.website/university-of-st-andrews-global-fellowship/ FEB 26
 - [ ] EUI Leadership Program in Italy 2027-2028 | Fully Funded https://scholarshipscorner.website/eui-leadership-program/ FEB 19
+- [ ] CERN Technical Student Program 2027 in Switzerland | Fully Funded https://scholarshipscorner.website/cern-technical-student-program/ FEB 28
 
 </details>
 
