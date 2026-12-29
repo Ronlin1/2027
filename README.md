@@ -219,6 +219,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] OECD Internship Programme 2027-28 in France: Paid Internship Opportunities in Anti-Corruption, Public Integ... https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/ JAN 12
 - [ ] The Renaissance Africa Energy Internship Programme 2027 https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027/ JAN 14
 - [ ] West Africa Regional Public Health Emergency Management Intermediate Training 2027 https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027/ JAN 28
+- [ ] Commonwealth Young Leaders Fellowship 2027 https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/ JAN 2
+- [ ] Erasmus Mundus EACH Scholarship 2027 | Fully Funded https://scholarshipscorner.website/erasmus-mundus-each-scholarship/ JAN 2
 
 </details>
 
