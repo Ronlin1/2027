@@ -224,6 +224,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Istituto Svizzero Residencies 2027/2028: Apply for Creative and Academic Residency Opportunities in Rome, M... https://opportunitiesforyouth.org/2026/12/29/istituto-svizzero-residencies-2027-2028-apply-for-creative-and-academic-residency-opportunities-in-rome-milan-and-palermo-italy/ JAN 14
 - [ ] Renaissance Africa Energy Internship 2027 https://opportunitydesk.org/2026/12/29/renaissance-africa-energy-internship-2027/ JAN 14
 - [ ] Deakin University Graduate Research Scholarships in Australia | Fully Funded https://scholarshipscorner.website/deakin-university-graduate-research-scholarships/ JAN 15
+- [ ] Hoffmann Leaders for Planetary Futures: Global Leadership Programme for Climate and Nature Leaders https://opportunitiesforyouth.org/2026/12/29/hoffmann-leaders-for-planetary-futures-global-leadership-programme-for-climate-and-nature-leaders/ JAN 15
+- [ ] Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027 https://opportunitiesforyouth.org/2026/12/29/nikes-625000-annual-grant-initiative-supporting-indigenous-youth-sports-in-north-america-n7-fund-2026-2027/ JAN 27
 
 </details>
 
