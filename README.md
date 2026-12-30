@@ -226,6 +226,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Deakin University Graduate Research Scholarships in Australia | Fully Funded https://scholarshipscorner.website/deakin-university-graduate-research-scholarships/ JAN 15
 - [ ] Hoffmann Leaders for Planetary Futures: Global Leadership Programme for Climate and Nature Leaders https://opportunitiesforyouth.org/2026/12/29/hoffmann-leaders-for-planetary-futures-global-leadership-programme-for-climate-and-nature-leaders/ JAN 15
 - [ ] Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027 https://opportunitiesforyouth.org/2026/12/29/nikes-625000-annual-grant-initiative-supporting-indigenous-youth-sports-in-north-america-n7-fund-2026-2027/ JAN 27
+- [ ] Fully Funded Policy Fellowship 2027 in Germany: CHA and NHF Open Applications for Pre-Doctoral and Postdoct... https://opportunitiesforyouth.org/2026/12/30/fully-funded-policy-fellowship-2027-in-germany-cha-and-nhf-open-applications-for-pre-doctoral-and-postdoctoral-researchers-in-berlin/ JAN 1
+- [ ] James Marshall Public Policy Postdoctoral Fellowship 2027–2028 in the United States: $60,000 Annual Stipend... https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/ JAN 1
 
 </details>
 
