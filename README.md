@@ -234,6 +234,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] United Nations Italian Fellowships Programme 2026–2027: Apply for 42 International Fellowship Positions wit... https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/ JAN 4
 - [ ] European Commission Youth Cultural Ambassadors Network 2027: Apply to Shape EU Cultural Policy https://opportunitiesforyouth.org/2026/12/30/european-commission-youth-cultural-ambassadors-network-2027-apply-to-shape-eu-cultural-policy/ JAN 1
 - [ ] HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship 2027 https://opportunitydesk.org/2026/12/30/scoja-fellowship-2027/ JAN 5
+- [ ] European Youth Press SUPPORT-Y Youth Newsroom 2027: Paid Opportunities for Young Journalists and Content Cr... https://opportunitiesforyouth.org/2026/12/30/european-youth-press-support-y-youth-newsroom-2027-paid-opportunities-for-young-journalists-and-content-creators-in-europe/ JAN 1
+- [ ] UNICEF Jobs in Vietnam 2027: 12 Career Opportunities in Education, Child Protection, Health, Technology and... https://opportunitiesforyouth.org/2026/12/30/unicef-jobs-in-vietnam-2027-12-career-opportunities-in-education-child-protection-health-technology-and-development/ JAN 7
 
 </details>
 
