@@ -232,6 +232,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/ JAN 28
 - [ ] NatSec Connect Mentorship Program 2027: Apply for an Exclusive National Security and Foreign Policy Mentors... https://opportunitiesforyouth.org/2026/12/30/natsec-connect-mentorship-program-2027-apply-for-an-exclusive-national-security-and-foreign-policy-mentorship-opportunity-in-the-united-states/ JAN 4
 - [ ] United Nations Italian Fellowships Programme 2026–2027: Apply for 42 International Fellowship Positions wit... https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/ JAN 4
+- [ ] European Commission Youth Cultural Ambassadors Network 2027: Apply to Shape EU Cultural Policy https://opportunitiesforyouth.org/2026/12/30/european-commission-youth-cultural-ambassadors-network-2027-apply-to-shape-eu-cultural-policy/ JAN 1
+- [ ] HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship 2027 https://opportunitydesk.org/2026/12/30/scoja-fellowship-2027/ JAN 5
 
 </details>
 
