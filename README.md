@@ -228,6 +228,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America: N7 Fund 2026–2027 https://opportunitiesforyouth.org/2026/12/29/nikes-625000-annual-grant-initiative-supporting-indigenous-youth-sports-in-north-america-n7-fund-2026-2027/ JAN 27
 - [ ] Fully Funded Policy Fellowship 2027 in Germany: CHA and NHF Open Applications for Pre-Doctoral and Postdoct... https://opportunitiesforyouth.org/2026/12/30/fully-funded-policy-fellowship-2027-in-germany-cha-and-nhf-open-applications-for-pre-doctoral-and-postdoctoral-researchers-in-berlin/ JAN 1
 - [ ] James Marshall Public Policy Postdoctoral Fellowship 2027–2028 in the United States: $60,000 Annual Stipend... https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/ JAN 1
+- [ ] HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship II for... https://www.opportunitiesforafricans.com/humangle-strengthening-community-journalism-and-human-rights-advocacy-in-northern-nigeria-fellowship-ii/ JAN 5
+- [ ] The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/ JAN 28
 
 </details>
 
