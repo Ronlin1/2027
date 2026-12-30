@@ -230,6 +230,8 @@ The checklist uses early planning dates. For example, Elevate Africa appears bel
 - [ ] James Marshall Public Policy Postdoctoral Fellowship 2027–2028 in the United States: $60,000 Annual Stipend... https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/ JAN 1
 - [ ] HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship II for... https://www.opportunitiesforafricans.com/humangle-strengthening-community-journalism-and-human-rights-advocacy-in-northern-nigeria-fellowship-ii/ JAN 5
 - [ ] The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/ JAN 28
+- [ ] NatSec Connect Mentorship Program 2027: Apply for an Exclusive National Security and Foreign Policy Mentors... https://opportunitiesforyouth.org/2026/12/30/natsec-connect-mentorship-program-2027-apply-for-an-exclusive-national-security-and-foreign-policy-mentorship-opportunity-in-the-united-states/ JAN 4
+- [ ] United Nations Italian Fellowships Programme 2026–2027: Apply for 42 International Fellowship Positions wit... https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/ JAN 4
 
 </details>
 
