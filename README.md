@@ -145,6 +145,8 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 15 Jan | [University of Pecs Hungary Scholarship 2027](https://scholarshipscorner.website/university-of-pecs-hungary-scholarship/) |
 | 15 Jan | [Yale University Summer Research Program 2027 in USA](https://scholarshipscorner.website/yale-university-summer-research-program/) |
 | 15 Jan | [Youth Ambassadors Program · Spring](https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/) |
+| 15 Jan | [Applications Open: Travel Gants Turning Exchange into Experience](https://www2.fundsforngos.org/fellowships/applications-open-travel-gants-turning-exchange-into-experience/) |
+| 15 Jan | [Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservatio...](https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/) |
 | 16 Jan | [GIZ Civil Society Gender Equality Forum 2027](https://opportunitiesforyouth.org/2026/12/23/giz-civil-society-gender-equality-forum-2027-call-for-expressions-of-interest-for-serbian-organisations-berlin-process/) · *reminder* |
 | 17 Jan | [ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF)](https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/) |
 | 17 Jan | [Hospital Partnerships Alliance Global Innovation Challenge 2027](https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/) |
