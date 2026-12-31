@@ -169,12 +169,12 @@ def extract_deadline_date(text: str) -> date | None:
     clean_text = text_from_html(text)
 
     for match in DEADLINE_WORDS.finditer(clean_text):
-        window = clean_text[match.start() : match.end() + 180]
+        window = clean_text[match.start() : match.end() + 95]
         parsed = find_first_date(window)
         if parsed:
             return parsed
 
-    return find_first_date(clean_text)
+    return None
 
 
 def display_deadline(deadline: date, buffer_days: int) -> date:
@@ -236,7 +236,10 @@ def normalize_url(url: str) -> str:
 
 
 def normalize_title(title: str) -> str:
-    title = clean_title(title).lower()
+    title = clean_title(title).lower().replace("programme", "program")
+    title = re.split(r"\s+[|–—]\s+|\s*\((?:fully funded|paid|funded)\)", title)[0]
+    title = re.sub(r"\b(?:fully funded|how to apply)\b", "", title)
+    title = title.replace("&", " and ")
     title = re.sub(r"\b20\d{2}\b", " ", title)
     title = re.sub(r"^(the|a|an)\s+", "", title)
     return re.sub(r"[^a-z0-9]+", " ", title).strip()
@@ -261,6 +264,8 @@ def existing_titles(readme: str) -> set[str]:
     titles = set()
     for line in readme.splitlines():
         match = re.match(r"^- \[[ xX]\]\s+(.+?)\s+https?://", line)
+        if not match:
+            match = re.search(r"^\| [^|]+ \| \[([^]]+)\]\(", line)
         if match:
             title = normalize_title(match.group(1))
             if title:
@@ -282,6 +287,14 @@ def month_section_pattern(month: str) -> re.Pattern[str]:
 
 
 def insert_line_into_section(section: str, line: str) -> str:
+    if line.startswith("| "):
+        # Keep the calendar ordered without reformatting hand-edited rows.
+        end = section.index("</details>")
+        for row in re.finditer(r"(?m)^\| (\d\d) .*", section):
+            if row.group(1) > line[2:4]:
+                return section[:row.start()] + line + "\n" + section[row.start():]
+        return section[:end].rstrip() + "\n" + line + "\n\n" + section[end:]
+
     placeholder = re.search(r"(?m)^- \[ \]\s*$", section)
     if placeholder:
         return section[: placeholder.start()] + line + "\n" + section[placeholder.start() :]
@@ -366,6 +379,10 @@ def insert_opportunities(
     updated = readme
     added: list[Opportunity] = []
     seen_urls = existing_urls(readme)
+    if "<!-- deadline-calendar -->" in readme:
+        # Alternate coverage of programmes already consolidated in the calendar.
+        aliases = Path(__file__).resolve().parents[1] / "data" / "merged_urls.txt"
+        seen_urls.update(normalize_url(url) for url in aliases.read_text(encoding="utf-8").splitlines())
     seen_titles = existing_titles(readme)
 
     for opportunity in opportunities:
@@ -380,6 +397,17 @@ def insert_opportunities(
         listed_date = listed_deadline(opportunity.deadline, today=today, buffer_days=buffer_days)
         line = format_opportunity_line(opportunity, buffer_days=buffer_days, today=today)
         month = MONTHS[listed_date.month - 1]
+        if "<!-- deadline-calendar -->" in updated:
+            month = MONTHS[opportunity.deadline.month - 1]
+            if not month_section_pattern(month).search(updated):
+                raise ValueError(f"Missing calendar section for {month}")
+            title = html.escape(clean_title(opportunity.title), quote=False)
+            title = re.sub(r"[\[\]|]", " ", title)
+            url = clean_url(opportunity.url)
+            if not re.match(r"^https?://[^\s<>]+$", url):
+                continue
+            url = url.replace("(", "%28").replace(")", "%29").replace("|", "%7C")
+            line = f"| {opportunity.deadline:%d %b} | [{title}]({url}) | Feed |"
         updated = insert_line_for_month(updated, month, line)
         added.append(opportunity)
         seen_urls.add(normalize_url(opportunity.url))
@@ -490,7 +518,8 @@ def opportunity_from_item(item: FeedItem, today: date, page_fetch_allowed: bool)
     if deadline is None and page_fetch_allowed:
         try:
             page_text = fetch_text(item.url)
-            deadline = extract_deadline_date(page_text)
+            article = re.search(r"(?is)<article\b[^>]*>(.*?)</article>", page_text)
+            deadline = extract_deadline_date(article.group(1) if article else page_text)
             time.sleep(0.4)
         except (TimeoutError, urllib.error.URLError, UnicodeError, OSError, http.client.IncompleteRead) as exc:
             print(f"warning: failed to inspect {item.url}: {exc}", file=sys.stderr)
@@ -546,7 +575,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Add new opportunities to README.md.")
     parser.add_argument("--readme", default="README.md", help="Path to README.md")
     parser.add_argument("--max-items", type=int, default=int(os.getenv("MAX_ITEMS", "2")))
-    parser.add_argument("--buffer-days", type=int, default=3)
+    parser.add_argument("--buffer-days", type=int, default=0)
     parser.add_argument("--today", help="Override today's date as YYYY-MM-DD for tests or manual runs")
     parser.add_argument("--feed", action="append", dest="feeds", help="Replacement feed URL; repeat for multiple feeds")
     parser.add_argument(

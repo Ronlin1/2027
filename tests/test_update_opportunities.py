@@ -65,6 +65,28 @@ README_WITH_AUG_ONLY = """# Tracker
 
 
 class OpportunityUpdaterTests(unittest.TestCase):
+    def test_calendar_inserts_in_deadline_order_and_skips_repeat_titles(self):
+        calendar = """<!-- deadline-calendar -->
+<details open>
+ <summary><h2> FEB :sparkles: </h2></summary>
+
+| Date | Opportunity | Date source |
+| --- | --- | --- |
+| 12 Feb | [Example Grant](https://example.org/grant) | Official |
+
+</details>
+"""
+        grant = Opportunity("Example Grant 2027 (Fully Funded)", "https://example.org/other", date(2027, 2, 12), "test")
+        award = Opportunity("New Award", "https://example.org/new", date(2027, 2, 1), "test")
+        updated, added = insert_opportunities(calendar, [grant, award], today=date(2026, 12, 31))
+        self.assertEqual(added, [award])
+        self.assertLess(updated.index("01 Feb"), updated.index("12 Feb"))
+        self.assertEqual(updated.count("<details open>"), 1)
+
+    def test_programme_start_is_not_a_deadline(self):
+        self.assertIsNone(extract_deadline_date("The fellowship begins on July 8, 2027."))
+
+
     def test_accepts_january_2027_opportunity_in_december_2026(self):
         item = FeedItem("Global AI Fellowship 2027", "https://example.org/apply",
                         "Deadline: January 2, 2027.", "fixture")
