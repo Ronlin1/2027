@@ -61,6 +61,7 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 05 Jan | [Erasmus Mundus EACH Scholarship 2027](https://scholarshipscorner.website/erasmus-mundus-each-scholarship/) |
 | 05 Jan | [Health Center Program · Service Area Competition (US)](https://www2.fundsforngos.org/fellowships/cfas-service-area-competition-health-center-program-united-states/) · *reminder* |
 | 05 Jan | [Plan International USA Youth Advisory Board 2027](https://opportunitiesforyouth.org/2026/12/20/plan-international-usa-youth-advisory-board-2027-apply-for-a-paid-youth-leadership-and-advocacy-opportunity/) · *reminder* |
+| 05 Jan | [Ashinaga Africa Initiative: Fully Funded International Leadership and University Scholarship Programme for...](https://opportunitiesforyouth.org/2026/12/31/ashinaga-africa-initiative-aai-fully-funded-international-leadership-and-university-scholarship-programme-for-young-africans/) |
 | 06 Jan | [OpenAI Foundation · Nonprofit AI Engineering Fellowship](https://opportunityportal.info/openai-foundation-fellowship/) |
 | 07 Jan | [Columbia SPS CUNY Fellowship 2027](https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/) |
 | 07 Jan | [Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa](https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/) |
@@ -81,6 +82,7 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 08 Jan | [The Paradigm Initiative PIN@20 Essay Competition for young Africans.](https://www.opportunitiesforafricans.com/the-paradigm-initiative-pin20-essay-competition-for-young-africans/) |
 | 08 Jan | [Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)](https://www2.fundsforngos.org/fellowships/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine/) · *reminder* |
 | 08 Jan | [the Aspen Institute Early Career Advisory Group 2027–2028](https://opportunitiesforyouth.org/2026/12/17/apply-for-the-aspen-institute-early-career-advisory-group-2027-2028-earn-12000-through-a-paid-youth-leadership-opportunity-in-the-united-states/) · *reminder* |
+| 08 Jan | [Global Artivism Program Director 2027: Remote Global Opportunity Offering $5,000–$6,000 Monthly for Movemen...](https://opportunitiesforyouth.org/2026/12/31/global-artivism-program-director-2027-remote-global-opportunity-offering-5000-6000-monthly-for-movement-building-and-cultural-activism-leaders/) |
 | 09 Jan | [FAO–GEF Small Grants Programme 2027](https://opportunitiesforyouth.org/2026/12/30/fao-gef-small-grants-programme-2027-apply-for-up-to-75000-to-fund-community-led-environmental-and-sustainable-development-projects-in-uganda/) · *reminder* |
 | 09 Jan | [Rauschenberg Medical Emergency Grants for Artists (US)](https://www2.fundsforngos.org/fellowships/cfas-rauschenberg-medical-emergency-grants-for-artists-us/) · *reminder* |
 | 09 Jan | [SUSI Programme for Scholars (Vietnam)](https://www2.fundsforngos.org/individuals/submit-applications-susi-programme-for-scholars-vietnam/) · *reminder* |
