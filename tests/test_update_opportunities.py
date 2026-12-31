@@ -70,9 +70,9 @@ class OpportunityUpdaterTests(unittest.TestCase):
 <details open>
  <summary><h2> FEB :sparkles: </h2></summary>
 
-| Date | Opportunity | Date source |
-| --- | --- | --- |
-| 12 Feb | [Example Grant](https://example.org/grant) | Official |
+| Date | Opportunity |
+| --- | --- |
+| 12 Feb | [Example Grant](https://example.org/grant) |
 
 </details>
 """
@@ -80,6 +80,7 @@ class OpportunityUpdaterTests(unittest.TestCase):
         award = Opportunity("New Award", "https://example.org/new", date(2027, 2, 1), "test")
         updated, added = insert_opportunities(calendar, [grant, award], today=date(2026, 12, 31))
         self.assertEqual(added, [award])
+        self.assertIn("| 01 Feb | [New Award](https://example.org/new) |\n", updated)
         self.assertLess(updated.index("01 Feb"), updated.index("12 Feb"))
         self.assertEqual(updated.count("<details open>"), 1)
 

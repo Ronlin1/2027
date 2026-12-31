@@ -407,7 +407,7 @@ def insert_opportunities(
             if not re.match(r"^https?://[^\s<>]+$", url):
                 continue
             url = url.replace("(", "%28").replace(")", "%29").replace("|", "%7C")
-            line = f"| {opportunity.deadline:%d %b} | [{title}]({url}) | Feed |"
+            line = f"| {opportunity.deadline:%d %b} | [{title}]({url}) |"
         updated = insert_line_for_month(updated, month, line)
         added.append(opportunity)
         seen_urls.add(normalize_url(opportunity.url))
