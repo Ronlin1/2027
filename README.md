@@ -119,7 +119,9 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 13 Jan | [Queen Elizabeth Commonwealth Scholarships](https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/) · *15:00 UTC* |
 | 13 Jan | [SPAR AI Safety Fellowship](https://sparai.org/) · *AoE* |
 | 13 Jan | [World Press Photo Contest 2027](https://scholarshipscorner.website/world-press-photo-contest/) |
+| 13 Jan | [Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and...](https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/) |
 | 14 Jan | [EMILDAI 2027–2029 Scholarships](https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/) · *reminder* |
+| 14 Jan | [White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U...](https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/) |
 | 15 Jan | [CJID/DUBAWA Practical AI for Ghanaian Media Professionals Program 2027](https://opportunitydesk.org/2026/12/30/cjid-dubawa-practical-ai-for-ghanaian-media-professionals-program-2027/) |
 | 15 Jan | [Deakin University Graduate Research Scholarships in Australia](https://scholarshipscorner.website/deakin-university-graduate-research-scholarships/) · *reminder* |
 | 15 Jan | [EU Delegation to Cabo Verde Funded Traineeship 2027](https://opportunitiesforyouth.org/2026/12/16/eu-delegation-to-cabo-verde-funded-traineeship-2027-apply-for-a-six-month-political-press-and-information-internship/) |
