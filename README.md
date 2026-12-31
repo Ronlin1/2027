@@ -63,6 +63,7 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 05 Jan | [Plan International USA Youth Advisory Board 2027](https://opportunitiesforyouth.org/2026/12/20/plan-international-usa-youth-advisory-board-2027-apply-for-a-paid-youth-leadership-and-advocacy-opportunity/) · *reminder* |
 | 05 Jan | [Ashinaga Africa Initiative: Fully Funded International Leadership and University Scholarship Programme for...](https://opportunitiesforyouth.org/2026/12/31/ashinaga-africa-initiative-aai-fully-funded-international-leadership-and-university-scholarship-programme-for-young-africans/) |
 | 06 Jan | [OpenAI Foundation · Nonprofit AI Engineering Fellowship](https://opportunityportal.info/openai-foundation-fellowship/) |
+| 06 Jan | [Westminster Foundation for Democracy Programme Manager, Africa Team 2027](https://opportunitiesforyouth.org/2026/12/18/westminster-foundation-for-democracy-programme-manager-africa-team-2027-uk-based-international-development-job-paying-40000-per-year/) |
 | 07 Jan | [Columbia SPS CUNY Fellowship 2027](https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/) |
 | 07 Jan | [Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa](https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/) |
 | 07 Jan | [European Commission Sport Supports Grant 2027](https://opportunitiesforyouth.org/2026/12/20/european-commission-sport-supports-grant-2027-apply-for-up-to-e400000-to-support-young-people-affected-by-war-and-humanitarian-crises/) |
@@ -142,7 +143,6 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 15 Jan | [UNU-IAS Scholarships 2027 in Japan](https://opportunitiesforyouth.org/2026/12/24/unu-ias-scholarships-2027-in-japan-apply-for-msc-and-phd-programmes-in-sustainability-at-united-nations-university/) · *reminder* |
 | 15 Jan | [University of Debrecen Stipendium Hungaricum Scholarship 2027](https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/) |
 | 15 Jan | [University of Pecs Hungary Scholarship 2027](https://scholarshipscorner.website/university-of-pecs-hungary-scholarship/) |
-| 15 Jan | [Westminster Foundation for Democracy Programme Manager, Africa Team 2027](https://opportunitiesforyouth.org/2026/12/18/westminster-foundation-for-democracy-programme-manager-africa-team-2027-uk-based-international-development-job-paying-40000-per-year/) |
 | 15 Jan | [Yale University Summer Research Program 2027 in USA](https://scholarshipscorner.website/yale-university-summer-research-program/) |
 | 15 Jan | [Youth Ambassadors Program · Spring](https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/) |
 | 16 Jan | [GIZ Civil Society Gender Equality Forum 2027](https://opportunitiesforyouth.org/2026/12/23/giz-civil-society-gender-equality-forum-2027-call-for-expressions-of-interest-for-serbian-organisations-berlin-process/) · *reminder* |
