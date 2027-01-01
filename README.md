@@ -182,6 +182,8 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 31 Jan | [The Public Health Emergency Preparedness, Response and Recovery Fellowship Program 2027](https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/) |
 | 31 Jan | [The West Africa Regional Public Health Emergency Management Intermediate Training Program 2027](https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/) |
 | 31 Jan | [beVisioneers Fellowship](https://bevisioneers.world/faqs/fellowship) |
+| 31 Jan | [Call for Nominations: Young Professionals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/call-for-nominations-young-professionals-for-iahr-global-water-award/) |
+| 31 Jan | [Nominate Outstanding Individuals for IAHR Global Water Award](https://www2.fundsforngos.org/fellowships/nominate-outstanding-individuals-for-iahr-global-water-award/) |
 
 </details>
 
