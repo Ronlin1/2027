@@ -123,6 +123,7 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 13 Jan | [Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and...](https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/) |
 | 14 Jan | [EMILDAI 2027–2029 Scholarships](https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/) · *reminder* |
 | 14 Jan | [White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U...](https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/) |
+| 14 Jan | [White House Fellows Program 2027-2028](https://opportunitydesk.org/2027/01/01/white-house-fellows-program-2027-2028/) |
 | 15 Jan | [CJID/DUBAWA Practical AI for Ghanaian Media Professionals Program 2027](https://opportunitydesk.org/2026/12/30/cjid-dubawa-practical-ai-for-ghanaian-media-professionals-program-2027/) |
 | 15 Jan | [Deakin University Graduate Research Scholarships in Australia](https://scholarshipscorner.website/deakin-university-graduate-research-scholarships/) · *reminder* |
 | 15 Jan | [EU Delegation to Cabo Verde Funded Traineeship 2027](https://opportunitiesforyouth.org/2026/12/16/eu-delegation-to-cabo-verde-funded-traineeship-2027-apply-for-a-six-month-political-press-and-information-internship/) |
@@ -163,6 +164,7 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 22 Jan | [Africa AiPreneur Prize 2027 ($200,000 grand prize)](https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/) |
 | 22 Jan | [Broadbent Institute Emerging Leaders Program 2027](https://opportunitydesk.org/2026/12/24/broadbent-institute-emerging-leaders-program-2027/) |
 | 24 Jan | [BlueDot Impact Deep Field Fellowship 2027](https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/) |
+| 24 Jan | [AWS Student Builder Group Leaders Program 2027: Applications Open for Students to Lead Campus Tech Communit...](https://opportunitiesforyouth.org/2027/01/01/aws-student-builder-group-leaders-program-2027-applications-open-for-students-to-lead-campus-tech-communities-build-cloud-and-ai-skills-and-connect-with-aws-professionals/) |
 | 25 Jan | [The AIJN Investigative Story Grants and Mentorship Programme 2027](https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027/) |
 | 28 Jan | [British Council English Language Assistants Programme 2027–2028](https://opportunitiesforyouth.org/2026/12/23/british-council-english-language-assistants-programme-2027-2028-paid-teaching-opportunities-abroad/) |
 | 29 Jan | [Physical AI Fellowship 2027 for Startups](https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/) |
