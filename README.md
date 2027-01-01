@@ -170,7 +170,9 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 25 Jan | [The AIJN Investigative Story Grants and Mentorship Programme 2027](https://www.opportunitiesforafricans.com/the-aijn-investigative-story-grants-and-mentorship-programme-2027/) |
 | 28 Jan | [British Council English Language Assistants Programme 2027–2028](https://opportunitiesforyouth.org/2026/12/23/british-council-english-language-assistants-programme-2027-2028-paid-teaching-opportunities-abroad/) |
 | 29 Jan | [Physical AI Fellowship 2027 for Startups](https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/) |
+| 29 Jan | [The New York Community Trust 2027 Paid Philanthropy Fellowships: Earn $25 Per Hour Through a One-Year Fello...](https://opportunitiesforyouth.org/2027/01/01/the-new-york-community-trust-2027-paid-philanthropy-fellowships-earn-25-per-hour-through-a-one-year-fellowship-in-new-york-usa/) |
 | 30 Jan | [Nike’s $625,000 Annual Grant Initiative Supporting Indigenous Youth Sports in North America](https://opportunitiesforyouth.org/2026/12/29/nikes-625000-annual-grant-initiative-supporting-indigenous-youth-sports-in-north-america-n7-fund-2026-2027/) |
+| 30 Jan | [Nike N7 Fund 2026–2027: Annual Grant Funding to Empower Indigenous Youth Through Sports in North America](https://opportunitiesforyouth.org/2026/12/31/nike-n7-fund-2026-2027-annual-grant-funding-to-empower-indigenous-youth-through-sports-in-north-america/) |
 | 31 Jan | [Aalto Summer Research Program 2027 in Finland](https://scholarshipscorner.website/aalto-summer-research-program/) |
 | 31 Jan | [Canadian Water Resources Association Scholarships 2027](https://opportunitiesforyouth.org/2026/12/23/canadian-water-resources-association-cwra-scholarships-2027-apply-for-graduate-funding-worth-up-to-5000-in-canada/) |
 | 31 Jan | [Commonwealth Youth Awards](https://thecommonwealth.org/news/nominations-2027-commonwealth-youth-awards-open) · *23:59 GMT* |
