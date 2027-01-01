@@ -199,6 +199,8 @@ Dates marked *reminder* are early planning targets. Check the linked programme f
 | 01 Feb | [Qynari Story Competition](https://qynari.com/articles/Build-a-story-Win-%2410000) |
 | 02 Feb | [Critical Emerging Technologies Exchange](https://ke.usembassy.gov/critical-emerging-technologies-exchange-2027/) · *16:00 GMT* |
 | 03 Feb | [HKU Summer Research Programme 2027 for International Students](https://www.scholarshipregion.com/university-of-hong-kong-summer-internship/) |
+| 03 Feb | [University of Hong Kong Summer Program 2027   Funded](https://scholarshipscorner.website/university-of-hong-kong-summer-program/) |
+| 10 Feb | [AfricaTech Prize 2027 for African Startups](https://opportunitydesk.org/2027/01/01/africatech-prize-2027/) |
 | 12 Feb | [Eisenhower Fellowships Innovative Entrepreneurs Program 2027](https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/) |
 | 12 Feb | [Youth Ambassadors Program · Summer and fall](https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/) |
 | 15 Feb | [Future Action Conference 2027 in Hungary](https://scholarshipscorner.website/future-action-conference-hungary/) |
